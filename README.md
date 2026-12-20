@@ -14,24 +14,29 @@ A printable way to explore fisheye converters on a fixed-lens DigiFilm camera. A
 
 ## Start here
 
-| Goal | Download | First part to try |
-|---|---|---|
-| Check the camera fit | [V2.2](downloads/DigiFilm-2.2.zip) | B35.0 with arc toward the finder |
-| Check 37 mm threads | [V4.1](downloads/DigiFilm-4.1.zip) | Test Plate with three clearances and a pilot plug |
-| Try the scalloped grip | [V4.2](downloads/DigiFilm-4.2.zip) | III with 24 scallops and a 41 mm outer diameter |
-| Investigate side light | [V4.3](downloads/DigiFilm-4.3.zip) | PLA carrier and a separate TPU 85A seal A |
-| Explore Moment optics | [V4](downloads/DigiFilm-4.zip) | Moment35 integrated socket |
+**Check the camera fit first.** Download [V2.2](downloads/DigiFilm-2.2.zip) and print `DigiFilm_V2_2_B_Plate.stl`. Try **b35.2 → b35.1 → b35.0** with the arc toward the viewfinder. Move down a size only if the gauge seats freely and still has play. Stop at resistance. The 35.0 mm sleeve worked best on the test camera.
 
-Open the ZIP and import either a plate or individual parts into your slicer at 100% in millimeters. Print only the parts you need. All mounts are dry-fit prototypes. Support the lens by hand and check glass clearance. The sleeve alone cannot be relied on to carry a lens.
+**If b35.0 binds, skip the V4 family on your camera.** Scaling the whole part changes the thread pitch or bayonet dimensions. [V3B.1](downloads/DigiFilm-3B.1.zip) offers larger sleeves for Moment. Even if b35.0 fits, check the empty V4 carrier again because it wraps farther around the barrel.
+
+| Next test | Download | What to print |
+|---|---|---|
+| 37 mm threads | [V4.1](downloads/DigiFilm-4.1.zip) | `DigiFilm_V41_Test_Plate.stl` includes three carriers and the pilot plug. Start with III off camera. |
+| Scalloped grip | [V4.2](downloads/DigiFilm-4.2.zip) | `DigiFilm_V42_Scalloped_M37_III.stl` uses the V4.1 III thread. |
+| Side light | [V4.3](downloads/DigiFilm-4.3.zip) | Print the PLA carrier and TPU 85A seal A separately. Compare with seal B. |
+| Moment T-Series | [V3B](downloads/DigiFilm-3B.zip) and [V4](downloads/DigiFilm-4.zip) | Try `Socket_test.stl` first, then check `DigiFilm_V4_Moment35.stl` separately. |
+
+**Sleeve size and thread fit are separate.** V2.2 labels give the sleeve diameter in millimeters. I, II and III vary the thread clearance while keeping a 35.0 mm sleeve. V4.1 III felt best with the printed plug. The SoCal lens still needs a metal fit test.
+
+On GitHub, open a ZIP and choose **Download raw file**. Extract it and read the included notes. Import one plate or the individual parts at 100% in millimeters. [Follow the 37 mm fit test](docs/37mm.md#fit-test) or [check the Moment bayonet](docs/moment.md) before bringing the optic near the camera.
 
 ## Hardware explored
 
 | Part | Where it fits |
 |---|---|
 | [SoCal Cameras 37 mm 0.2× LO-PRO](https://socalcameras.com/products/socal-cameras-37mm-0-2x-lo-pro-fisheye-for-camcorders-new-black-1) | Target for the V4 series. The 37 mm diameter is listed. The 0.75 mm pitch and rear clearance need verification. |
-| [Sensei SUR-2537 aluminum 25–37 mm step-up ring at B&H](https://www.bhphotovideo.com/c/product/997649-REG/sensei_sur_2537_25_37mm_step_up_ring.html) | Metal insert candidate for V3A and V3A.2. The 25 mm side faces the camera. Skip it for V4 direct threads. |
+| [Sensei SUR-2537 aluminum 25–37 mm step-up ring at B&H](https://www.bhphotovideo.com/c/product/997649-REG/sensei_sur_2537_25_37mm_step_up_ring.html) | Metal insert candidate for V3A and V3A.2. The 25 mm male side faces the camera. Its 37 mm female side cannot test the V4 socket. |
 | [Moment 14 mm fisheye](https://www.shopmoment.com/products/14mm-fisheye-lens) · [Mobile lenses](https://www.shopmoment.com/collections/mobile-lenses) | Select T-Series for the separate bayonet experiment. Lens engagement and alignment are pending. |
-| [3M 9472LE double-sided transfer tape with 300LSE adhesive](https://www.3m.com/3M/en_US/p/d/b40071705/) | Candidate for attaching the rigid carrier after testing. The opaque gasket handles stray light. [Seal test procedure](docs/37mm.md#seal-and-adhesive-test). |
+| [3M 9472LE double-sided transfer tape with 300LSE adhesive](https://www.3m.com/3M/en_US/p/d/b40071705/) | Industrial adhesive reference. The clear tape is 0.13 mm thick. Use a removable shim to check spacing during dry fits. [Seal test procedure](docs/37mm.md#seal-and-adhesive-test). |
 
 ## Process and testing
 
@@ -57,7 +62,7 @@ V4 removed the metal ring by printing the female thread directly. V4.1 added a p
 
 ### What the prints taught us
 
-On the test camera, 35.2 mm had some travel. A 35.0 mm bore and 5 mm central sleeve depth gave the best fit. A longer wrap hit the curved housing, so the B profile tapers toward the ends. The original threaded set was hard to start. With the V4.1 pilot plug, II and III engaged and III felt most secure. That result covers printed parts only. Metal thread fit, optical alignment, long-term attachment, light sealing and viewfinder clearance with an actual converter remain open.
+On the test camera, 35.2 mm had some travel. A 35.0 mm bore and 5 mm central sleeve depth gave the best fit. A longer wrap hit the curved housing, so the B profile tapers toward the ends. The V4.1 sleeve wraps 153° around the barrel, compared with 144° for V2.2. The original V4 threads were hard to start. With the V4.1 pilot plug, II and III engaged and III felt most secure. That result covers printed parts only. Metal thread fit, optical alignment, long-term attachment, light sealing and viewfinder clearance with an actual converter remain open.
 
 ### Open tests
 
@@ -69,11 +74,11 @@ On the test camera, 35.2 mm had some travel. A 35.0 mm bore and 5 mm central sle
 
 ## Design history
 
-Each link opens a version ZIP. Git commits reconstruct the design milestones from saved outputs. The A and B branches explore metal rings and Moment sockets respectively.
+Each link opens a version ZIP. Git commits reconstruct the design milestones from saved outputs. V3A explores metal rings and V3B explores Moment sockets. In V2.2, A and B label sleeve shapes. In V4.3, they label seals.
 
 | Version | Change |
 |---|---|
-| [4.3](downloads/DigiFilm-4.3.zip) | Seat two flexible side seal profiles on a recessed PLA rim |
+| [4.3](downloads/DigiFilm-4.3.zip) | Compare two flexible side seals on a recessed PLA rim, one at a time |
 | [4.2](downloads/DigiFilm-4.2.zip) | Scallop the outer edge of the III carrier |
 | [4.1](downloads/DigiFilm-4.1.zip) | Add pilot plug, progressive thread entry and three clearance trials |
 | [4](downloads/DigiFilm-4.zip) | Cut M37 threads, extend the sleeve and integrate the Moment carrier |
@@ -88,9 +93,11 @@ Each link opens a version ZIP. Git commits reconstruct the design milestones fro
 | [2](downloads/DigiFilm-2.zip) | Fit a 35 mm barrel with a partial rear sleeve |
 | [1](downloads/DigiFilm-1.zip) | Gauge 28 to 36 mm bezel sizes with plain ring pockets |
 
-## Working with the generators
+## Rebuild and verify
 
-The version ZIPs include the available Python geometry scripts. Use a scratch directory since scripts write into the current folder. Install numpy, trimesh, manifold3d, scipy, networkx and lxml. Unpack 4, 4.1, 4.2 and 4.3 into sibling folders named V4, V41, V42 and V43. Keep filenames intact. Run python build.py from inside V41, V42 or V43 with earlier folders present. V4 uses thread.py and gauge.py. Some scripts depend on the earlier source text, so keep an unedited copy. For Moment builds, place the original creator's 3MF alone in a sibling upload folder. V3B.1 includes the joint V2.2 generator.
+[Build instructions and checks](docs/build.md) cover every download. The [threaded generator](src/threaded.py) builds V4.1, V4.2 or V4.3 independently. Each ZIP also contains its own scripts.
+
+The [archive check](tools/check_downloads.py) inspects all 62 printable files across 14 downloads, including plates. The [fit check](tools/check_fit.py) simulates the V4.1 pilot in five sockets and checks each seal against the V4.3 carrier. These checks cannot establish printed tolerances, light sealing or lens retention.
 
 ## Credits
 
