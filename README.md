@@ -66,6 +66,8 @@ On the test camera, 35.2 mm had some travel. A 35.0 mm bore and 5 mm central sle
 
 ### Open tests
 
+[**SoCal 0.2× and 37 mm hardware · Test 01**](docs/tests/socal-01.md) covers the B&H part, metal thread fit, viewfinder obstruction, paired photos and side light with both TPU seals.
+
 - [ ] **Side light leaks** — Compare an unsealed mount, gasket A, gasket B and temporarily shaded seams under the same side lighting. Check flare and contrast.
 - [ ] **Real metal threads** — Measure the SoCal pitch and rear projection. Check for binding, wobble, bottoming and glass clearance.
 - [ ] **Moment bayonet** — Check tab engagement, release and optical centering with a supported T-Series lens.
