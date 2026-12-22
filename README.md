@@ -18,7 +18,7 @@ A printable way to explore fisheye converters on a fixed-lens DigiFilm camera. A
 
 **If b35.0 binds, skip V4 and M25 on your camera.** Scaling the whole part changes the thread pitch or bayonet dimensions. [V3B.1](downloads/DigiFilm-3B.1.zip) offers larger sleeves for Moment. Even if b35.0 fits, check each empty carrier again because it wraps farther around the barrel.
 
-**Using the Sensei 25–37 mm ring?** On the [A/B/C plate](downloads/DigiFilm-M25-ABC.zip), B threaded easily and seated flush with no wobble. The build-plate side worked best. The [M25-B full mount](downloads/DigiFilm-M25-B.zip) carries that same bore into the scalloped camera sleeve. **The full mount still needs a physical fit test.** Use [page 5](docs/tests/DigiFilm-SoCal-Checklist.pdf#page=5) to record it.
+**Using the Sensei 25–37 mm ring?** On the [A/B/C plate](downloads/DigiFilm-M25-ABC.zip), B threaded easily and seated flush with no wobble. The build-plate side worked best. The [M25-B full mount](downloads/DigiFilm-M25-B.zip) carries that same bore into the scalloped camera sleeve. **The ring screwed into the full M25-B and the assembly dry-fitted on the camera.** [See the photos](#m25-b-dry-fit) and [record repeat trials](docs/tests/socal-01.md#m25-step-up-ring).
 
 | Next test | Download | What to print |
 |---|---|---|
@@ -83,7 +83,19 @@ We tested the metal ring by itself on the [A/B/C plate](downloads/DigiFilm-M25-A
 | **B** | Original 25 III entry on both faces | **Best fit.** Screwed in easily and seated completely flush without wobble. The build-plate side worked better. |
 | C | Longer guide and gradual thread start | No separate fit details reported. |
 
-**What changed in M25-B?** The full mount uses B’s exact inner surface and retains the original 35.0 mm sleeve, 4 mm face and scalloped grip. B and the original 25 III have the same bed-side entry. The camera-side chamfer increased from 0.20 to 0.32 mm. We still do not know why the first III print caught. The next test checks seating, wobble and clean removal on the full mount.
+**What changed in M25-B?** The full mount uses B’s exact inner surface and retains the original 35.0 mm sleeve, 4 mm face and scalloped grip. B and the original 25 III have the same bed-side entry. The camera-side chamfer increased from 0.20 to 0.32 mm. We still do not know why the first III print caught. Repeat trials will check seating, wobble and clean removal.
+
+### M25-B dry fit
+
+The Sensei ring screwed into the full carrier and the assembly fit against the DigiFilm by hand. These photos show the ring alone, before adding the SoCal lens or the TPU band.
+
+| Angle · 01 | Front · 02 | Side · 03 |
+|---|---|---|
+| [![Sensei ring threaded into the printed mount](docs/tests/socal-01/m25-b-01.webp)](docs/tests/socal-01/m25-b-01.webp) | [![Front view showing finder clearance](docs/tests/socal-01/m25-b-02.webp)](docs/tests/socal-01/m25-b-02.webp) | [![Side gap near the curved body transition](docs/tests/socal-01/m25-b-03.webp)](docs/tests/socal-01/m25-b-03.webp) |
+
+The side view shows a gap at the curved panel transition. Whether that gap affects contrast is still unknown. The finder also sits close to the rim.
+
+[Band 01](downloads/DigiFilm-M25-B-Band-01.zip) stretches around the 24 scallops of the existing carrier. Its two flaps aim to shade the side gaps. The band cannot hold the lens on the camera. Use the [illustrated guide](docs/DigiFilm-M25-B-Band-Guide.pdf) and [page 7](docs/tests/DigiFilm-SoCal-Checklist.pdf#page=7) to compare the same scene with the seams open, shaded by card and covered by the band. **Physical band fit and light blocking remain untested.**
 
 ### Open tests
 
@@ -93,8 +105,9 @@ Use **page 5** for the [M25-B carrier](docs/tests/socal-01.md#m25-step-up-ring) 
 
 - [x] **First M25 trial** — [All three original carriers failed](docs/tests/socal-01.md#first-m25-trial).
 - [x] **Select the thread entry** — [B worked best from the bed side](docs/tests/socal-01.md#m25-entry-test).
-- [ ] **M25-B full mount** — Verify the ring pitch independently. Test the 25 mm end off camera for a flush seat, no play and clean release on three attempts. Check rear clearance again with the lens attached.
-- [ ] **Side light leaks** — Compare open and shaded seams on each mount. Try gaskets A and B separately on V4.3 only. Check flare and contrast.
+- [x] **M25-B initial dry fit** — Metal ring threaded into the full carrier and held against the camera.
+- [ ] **M25-B repeatability** — Verify the ring pitch independently. Test the 25 mm end off camera for a flush seat, no play and clean release on three attempts. Check rear clearance again with the lens attached.
+- [ ] **Side light leaks** — Compare open and shaded seams on each mount. Test Band 01 on M25-B. Try gaskets A and B separately on V4.3 only. Check flare and contrast.
 - [ ] **Real metal threads** — Measure the SoCal pitch and rear projection. Check for binding, wobble, bottoming and glass clearance.
 - [ ] **Moment bayonet** — Check tab engagement, release and optical centering with a supported T-Series lens.
 - [ ] **Image quality** — Compare focus, circular borders and corner shading against the bare camera. Check the finder and flash with each lens.

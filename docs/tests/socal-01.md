@@ -2,7 +2,7 @@
 
 **Status — Partial** · [Printable PDF](DigiFilm-SoCal-Checklist.pdf) · [37 mm guide](../37mm.md) · [Open tests](../../README.md#open-tests)
 
-**B gave the best entry in the [A/B/C comparison](#m25-entry-test).** The next test is the [M25-B full carrier](#m25-step-up-ring). The SoCal lens, clearance, image quality and side light tests remain open.
+**B gave the best entry in the [A/B/C comparison](#m25-entry-test).** The [full M25-B](#m25-step-up-ring) accepted the ring and dry-fitted on the camera. The SoCal lens, clearance, image quality and side light tests remain open.
 
 Can the SoCal seat squarely, stay clear of the DigiFilm glass and give us a centered fisheye image with a usable viewfinder?
 
@@ -15,6 +15,7 @@ Can the SoCal seat squarely, stay clear of the DigiFilm glass and give us a cent
 |---|---|---|
 | Sensei 25–37 mm ring alone | [M25 entry test](#m25-entry-test) with the [A/B/C plate](../../downloads/DigiFilm-M25-ABC.zip) | Page 6 works on its own |
 | Ring and [M25-B](../../downloads/DigiFilm-M25-B.zip) | [Full carrier test](#m25-step-up-ring) with the metal ring alone | Page 5 |
+| M25-B with [Band 01](#m25-b-band-01) | Check grip and compare side lighting | Page 7 |
 | Direct SoCal lens and V4 carrier | [Measure the lens](#1-unpack-and-measure), then test the V4.1 pilot and the lens separately. Leave the ring out. | Pages 1–4 |
 
 Set out calipers, a ruler and a pitch gauge if available. For photos, add a grid, desk lamp and opaque card. Only V4.3 takes the two TPU seals. Use separate copies of pages 2–4 for each lens setup.
@@ -98,9 +99,18 @@ If only the bed side catches, inspect for a lip on the first layer. If the threa
 
 ## M25 step-up ring
 
-**M25-B · Physical test pending** · [Download the carrier](../../downloads/DigiFilm-M25-B.zip) · [Fit guide](../37mm.md#m25-step-up-ring) · [PDF, page 5](DigiFilm-SoCal-Checklist.pdf#page=5)
+**M25-B · Initial dry fit successful** · [Download the carrier](../../downloads/DigiFilm-M25-B.zip) · [Fit guide](../37mm.md#m25-step-up-ring) · [PDF, page 5](DigiFilm-SoCal-Checklist.pdf#page=5)
 
-The new mount uses the exact B bore in a scalloped 35.0 mm carrier. The small test piece passed the initial seating check. The full carrier must pass its own test before camera use.
+- [x] The metal Sensei 25–37 mm ring screwed into the full M25-B carrier.
+- [x] The assembly dry-fitted against the camera with hand support.
+
+| Angle · 01 | Front · 02 | Side · 03 |
+|---|---|---|
+| [![Sensei ring threaded into the printed mount](socal-01/m25-b-01.webp)](socal-01/m25-b-01.webp) | [![Front view showing finder clearance](socal-01/m25-b-02.webp)](socal-01/m25-b-02.webp) | [![Side gap near the curved body transition](socal-01/m25-b-03.webp)](socal-01/m25-b-03.webp) |
+
+A gap is visible in 03. No TPU band or SoCal lens was installed. The flush, wobble-free result belongs to the small B test piece. Turn counts, play, release and measured clearance on the full carrier remain open.
+
+### Repeat the full carrier test
 
 - [ ] Print `DigiFilm-M25-B-Carrier.stl` at 100% in mm with the flat face on the bed, sleeve and **25 B** engraving up. Match the settings that worked for B. Let it cool. Check the bore and metal stem for debris, rough threads and a lip around the opening.
 
@@ -188,6 +198,15 @@ Use sections 3 and 4 for the supported assembly after both joints pass. Skip the
 | Wall with flash on | — | — | — | New shadow, flare or reflection — |
 | Real scene | — | — | — | Favorite frame and distortion — |
 
+## M25-B Band 01
+
+**Untested** · [Band ZIP](../../downloads/DigiFilm-M25-B-Band-01.zip) · [Fit guide](../DigiFilm-M25-B-Band-Guide.pdf) · [Page 7](DigiFilm-SoCal-Checklist.pdf#page=7)
+
+- [ ] Record filament, nozzle and layer height. Check that both flaps printed continuously.
+- [ ] Off camera, seat the band in the scallops with its dip toward the finder and its flaps toward the body. Leave the ring shoulder and sleeve clear.
+- [ ] Compare against photos 01–03. Check both gaps, finder obstruction and ring seating. Stop on slip, lift or tilt. Keep the lens independently supported.
+- [ ] After clearance checks, compare the three M25-B rows below with framing and exposure held steady. Remove the band and repeat the baseline.
+
 ## 5. Isolate side light
 
 - [ ] Use the same carrier within each comparison. Aim at a dark, textured subject with flash off. Keep a lamp just outside the frame. Hold its distance and angle fixed for each side.
@@ -196,8 +215,9 @@ Use sections 3 and 4 for the supported assembly after both joints pass. Skip the
 
 | Setup | Lamp left file | Lamp right file | Haze, contrast loss, gap or tilt |
 |---|---|---|---|
-| M25 · open seams | — | — | — |
-| M25 · seams shaded by card | — | — | — |
+| M25-B · open seams | — | — | — |
+| M25-B · seams shaded by card | — | — | — |
+| M25-B · Band 01 | — | — | — |
 | V4.3 · open seams | — | — | — |
 | V4.3 · seams shaded by card | — | — | — |
 | V4.3 · seal A alone | — | — | — |
@@ -210,7 +230,7 @@ If shading the seams repeatedly restores contrast, investigate side light. A fix
 | Decision | Finding and evidence |
 |---|---|
 | SoCal and B&H part compatibility | — |
-| Best M25 fit, repeatability and rear clearance | B gave the best initial entry from the bed side. M25-B seating, release, repeats and clearance are pending. |
+| Best M25 fit, repeatability and rear clearance | B gave the best initial entry from the bed side. M25-B accepted the ring and dry-fitted on the camera. Repeatability, release and clearance remain open. |
 | Best direct carrier, or why none passed | — |
 | Finder, flash and fisheye quality | — |
 | Side light and preferred seal, if any | — |
