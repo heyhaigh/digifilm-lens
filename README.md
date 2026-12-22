@@ -18,17 +18,18 @@ A printable way to explore fisheye converters on a fixed-lens DigiFilm camera. A
 
 **If b35.0 binds, skip V4 and M25 on your camera.** Scaling the whole part changes the thread pitch or bayonet dimensions. [V3B.1](downloads/DigiFilm-3B.1.zip) offers larger sleeves for Moment. Even if b35.0 fits, check each empty carrier again because it wraps farther around the barrel.
 
-**Have the Sensei 25–37 mm step-up ring?** Start with the [M25 kit](downloads/DigiFilm-M25.zip). The small end screws into the print, leaving the metal 37 mm socket facing out. For a direct lens fit, use the V4 threaded carrier without the ring. These are separate mounts.
+**Have the Sensei 25–37 mm step-up ring?** [Download the M25 A/B/C test plate](downloads/DigiFilm-M25-ABC.zip) and try the small end off camera. **None of the first three M25 carriers passed the metal ring test.** The new plate isolates the thread start before you spend time on another full mount. [Log the results](docs/tests/socal-01.md#m25-entry-test) or print **page 6** of the checklist.
 
 | Next test | Download | What to print |
 |---|---|---|
-| 25 mm step-up ring | [M25](downloads/DigiFilm-M25.zip) | `DigiFilm_M25x075_Plate.stl` has all three mounts. Start with **25 III** and the ring alone, off camera. [Fit instructions](docs/37mm.md#m25-step-up-ring) |
+| 25 mm thread entry | [M25 A/B/C](downloads/DigiFilm-M25-ABC.zip) | `DigiFilm-M25-Lead-In-ABC.stl` contains three labeled test rings. Try A first, then compare B and C from both sides. |
+| Full 25 mm carrier | [M25](downloads/DigiFilm-M25.zip) | Keep the original carriers for comparison. [Check the entry results first](docs/37mm.md#m25-step-up-ring). C’s new entry is only on the test plate. |
 | Direct 37 mm threads | [V4.1](downloads/DigiFilm-4.1.zip) | `DigiFilm_V41_Test_Plate.stl` includes three carriers and the pilot plug. Start with III off camera. |
 | Scalloped grip | [V4.2](downloads/DigiFilm-4.2.zip) | `DigiFilm_V42_Scalloped_M37_III.stl` uses the V4.1 III thread. |
 | Side light | [V4.3](downloads/DigiFilm-4.3.zip) | Print the PLA carrier and TPU 85A seal A separately. Compare with seal B. |
 | Moment T-Series | [V3B](downloads/DigiFilm-3B.zip) and [V4](downloads/DigiFilm-4.zip) | Try `Socket_test.stl` first, then check `DigiFilm_V4_Moment35.stl` separately. |
 
-**Sleeve size and thread fit are separate.** V2.2 labels give the sleeve diameter in millimeters. I, II and III vary the thread clearance while keeping a 35.0 mm sleeve. V4.1 III felt best with the printed plug. On M25, the engraved **25** identifies the socket and **III** gives the most clearance. The Sensei pitch and both metal fits still need physical checks.
+**Sleeve size and thread fit are separate.** V2.2 labels give the sleeve diameter in millimeters. I, II and III vary the thread clearance while keeping a 35.0 mm sleeve. On M25, the engraved **25** identifies the socket and **III** gives the most clearance. The A/B/C test rings stay off the camera.
 
 On GitHub, open a ZIP and choose **Download raw file**. Extract it and read the included notes. Import one plate or the individual parts at 100% in millimeters. [Follow the 37 mm fit test](docs/37mm.md#fit-test) or [check the Moment bayonet](docs/moment.md) before bringing the optic near the camera.
 
@@ -37,7 +38,7 @@ On GitHub, open a ZIP and choose **Download raw file**. Extract it and read the 
 | Part | Where it fits |
 |---|---|
 | [SoCal Cameras 37 mm 0.2× LO-PRO](https://socalcameras.com/products/socal-cameras-37mm-0-2x-lo-pro-fisheye-for-camcorders-new-black-1) | Target for the V4 series. The 37 mm diameter is listed. The 0.75 mm pitch and rear clearance need verification. |
-| [Sensei SUR-2537 aluminum 25–37 mm step-up ring at B&H](https://www.bhphotovideo.com/c/product/997649-REG/sensei_sur_2537_25_37mm_step_up_ring.html) | The new M25 carrier accepts a 25 mm male thread with an assumed 0.75 mm pitch. V3A and V3A.2 used smooth pockets. The ring's 37 mm female side cannot test the female V4 socket. |
+| [Sensei SUR-2537 aluminum 25–37 mm step-up ring at B&H](https://www.bhphotovideo.com/c/product/997649-REG/sensei_sur_2537_25_37mm_step_up_ring.html) | M25 targets the small male thread. Its pitch is provisionally 0.75 mm. The metal 37 mm socket faces the lens. It cannot test the female V4 socket. |
 | [Moment 14 mm fisheye](https://www.shopmoment.com/products/14mm-fisheye-lens) · [Mobile lenses](https://www.shopmoment.com/collections/mobile-lenses) | Select T-Series for the separate bayonet experiment. Lens engagement and alignment are pending. |
 | [3M 9472LE double-sided transfer tape with 300LSE adhesive](https://www.3m.com/3M/en_US/p/d/b40071705/) | Industrial adhesive reference. The clear tape is 0.13 mm thick. Use a removable shim to check spacing during dry fits. [Seal test procedure](docs/37mm.md#seal-and-adhesive-test). |
 
@@ -69,13 +70,29 @@ M25 keeps the V4.2 grip and replaces the center with a 25 mm through-thread. The
 
 On the test camera, 35.2 mm had some travel. A 35.0 mm bore and 5 mm central sleeve depth gave the best fit. A longer wrap hit the curved housing, so the B profile tapers toward the ends. The V4.1 sleeve wraps 153° around the barrel, compared with 144° for V2.2. The original V4 threads were hard to start. With the V4.1 pilot plug, II and III engaged and III felt most secure. That result covers printed parts only. Metal thread fit, optical alignment, long-term attachment, light sealing and viewfinder clearance with an actual converter remain open.
 
+### Why test the thread start?
+
+The first M25 carriers were printed with a **0.4 mm nozzle**. Only **25 I**, the tightest, caught the metal thread. Turning it took excessive pressure. The ring would not enter **25 II or III**, even though both have more clearance in the design. A close-up shows a rough spot inside the bore. Two ruler photos suggest a 0.75 mm pitch. We still need to verify the pitch and find where the ring catches.
+
+The [A/B/C plate](downloads/DigiFilm-M25-ABC.zip) tests one question at a time with the ring alone. **Results pending.**
+
+| Mark | What it tests |
+|---|---|
+| A | Does the stem slip freely into a smooth 25.44 mm bore? |
+| B | Does the original 25 III thread start cleanly from each face? |
+| C | Do a longer smooth guide and a gradual first thread help at the same pitch and clearance as B? |
+
+If only the bed side catches, inspect the first layer. If C alone starts smoothly, test that entry on a future carrier. A test ring cannot establish camera fit or lens retention.
+
 ### Open tests
 
 [**Test 01 · Results log**](docs/tests/socal-01.md) · [**Printable checklist**](docs/tests/DigiFilm-SoCal-Checklist.pdf)
 
-If you only have the ring, start with the [M25 step-up ring test](docs/tests/socal-01.md#m25-step-up-ring). **Print just page 5** if you already have the original four pages. When the lens arrives, use a separate copy of page 3 for each setup to compare clearance, viewfinder obstruction and photos.
+For the ring alone, print **page 6** for the entry test. Use **page 5** for a later full-carrier retest. With the lens, use a separate copy of page 3 for each setup to compare clearance, viewfinder obstruction and photos.
 
-- [ ] **M25 ring fit** — Verify the male pitch, test the ring alone in 25 III and repeat the best fit twice. Check rear clearance again with the lens attached.
+- [x] **First M25 trial** — [All three attempts failed](docs/tests/socal-01.md#first-m25-trial). No carrier selected.
+- [ ] **M25 entry** — [Compare A, B and C](docs/tests/socal-01.md#m25-entry-test) from the top and bed sides. Confirm the metal thread pitch independently.
+- [ ] **Full M25 fit** — Require a flush seat and clean release, then repeat twice. Check rear clearance again with the lens attached.
 - [ ] **Side light leaks** — Compare open and shaded seams on each mount. Try gaskets A and B separately on V4.3 only. Check flare and contrast.
 - [ ] **Real metal threads** — Measure the SoCal pitch and rear projection. Check for binding, wobble, bottoming and glass clearance.
 - [ ] **Moment bayonet** — Check tab engagement, release and optical centering with a supported T-Series lens.
