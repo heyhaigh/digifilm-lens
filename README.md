@@ -6,7 +6,7 @@
 
 A printable way to explore fisheye converters on a fixed-lens DigiFilm camera. A 35 mm partial sleeve locates the mount over the barrel while tapered ends clear the curved step between the black and white panels.
 
-[37 mm and SoCal guide](docs/37mm.md) · [Moment T-Series guide](docs/moment.md) · [Process and testing](#process-and-testing) · [All downloads](downloads)
+[37 mm and SoCal guide](docs/37mm.md) · [Moment T-Series guide](docs/moment.md) · [Process and testing](#process-and-testing) · [Printable checklist](docs/tests/DigiFilm-SoCal-Checklist.pdf) · [All downloads](downloads)
 
 <img src="docs/DigiFilm-SoCal.png" width="460" alt="Concept view of the DigiFilm camera with a black fisheye converter">
 
@@ -71,7 +71,9 @@ On the test camera, 35.2 mm had some travel. A 35.0 mm bore and 5 mm central sle
 
 ### Open tests
 
-[**SoCal 0.2× and 37 mm hardware · Test 01**](docs/tests/socal-01.md) covers the B&H part, metal thread fit, viewfinder obstruction, paired photos and side light with both TPU seals.
+[**Test 01 · Results log**](docs/tests/socal-01.md) · [**Printable checklist**](docs/tests/DigiFilm-SoCal-Checklist.pdf)
+
+If you only have the ring, start with the [M25 step-up ring test](docs/tests/socal-01.md#m25-step-up-ring). **Print just page 5** if you already have the original four pages. When the lens arrives, use a separate copy of page 3 for each setup to compare clearance, viewfinder obstruction and photos.
 
 - [ ] **M25 ring fit** — Verify the male pitch, test the ring alone in 25 III and repeat the best fit twice. Check rear clearance again with the lens attached.
 - [ ] **Side light leaks** — Compare open and shaded seams on each mount. Try gaskets A and B separately on V4.3 only. Check flare and contrast.

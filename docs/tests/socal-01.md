@@ -1,13 +1,20 @@
 # SoCal 0.2× and 37 mm hardware · Test 01
 
-**Status — Not started** · [37 mm guide](../37mm.md) · [Open tests](../../README.md#open-tests)
+**Status — Not started** · [Printable PDF](DigiFilm-SoCal-Checklist.pdf) · [37 mm guide](../37mm.md) · [Open tests](../../README.md#open-tests)
 
 Can the SoCal seat squarely, stay clear of the DigiFilm glass and give us a centered fisheye image with a usable viewfinder?
 
 > [!WARNING]
 > Dry fit only. Work over a padded surface. Keep the lens supported independently and leave the carrier unglued. Stop if anything binds, sheds plastic, tilts or touches glass. If clearance is uncertain, stop before putting the assembly on the camera.
 
-**Set out** the V4.1 carriers and pilot, calipers, a pitch gauge if available, a grid, a desk lamp and an opaque card. Add V4.2 and V4.3 with both seals if printed.
+**Choose the hardware you have.** Keep the two setups separate. A pass on one does not qualify the other.
+
+| Hardware | Start here | Printed sheet |
+|---|---|---|
+| Sensei 25–37 mm ring and [M25 carriers](../../downloads/DigiFilm-M25.zip) | [M25 step-up ring](#m25-step-up-ring). Test the small end by itself before adding a lens. | Page 5 works on its own |
+| Direct SoCal lens and V4 carrier | [Measure the lens](#1-unpack-and-measure), then test the V4.1 pilot and the lens separately. Leave the ring out. | Pages 1–4 |
+
+Set out calipers, a ruler and a pitch gauge if available. For photos, add a grid, desk lamp and opaque card. Only V4.3 takes the two TPU seals. Use separate copies of pages 2–4 for each lens setup.
 
 Use GitHub’s pencil to edit this log. Change `[ ]` to `[x]` for **checks performed**, including failed attempts. Replace dashes with observations or filenames. Mark skipped tests and give the reason. Use **Pass**, **Fail**, **Inconclusive** or **Skipped** in the verdict column.
 
@@ -28,11 +35,55 @@ Use GitHub’s pencil to edit this log. Change `[ ]` to `[x]` for **checks perfo
 
 **Identify the 37 mm end first.** If it is the [Sensei SUR-2537](https://www.bhphotovideo.com/c/product/997649-REG/sensei_sur_2537_25_37mm_step_up_ring.html), its 37 mm female side can receive the SoCal off camera. Its 25 mm male side cannot test V4. A different part with a verified **male M37 × 0.75** thread can test V4 separately. Leave the ring out of the direct SoCal-to-V4 assembly.
 
+## M25 step-up ring
+
+**Ring trial — Not started** · [Print and fit guide](../37mm.md#m25-step-up-ring) · [PDF, page 5](DigiFilm-SoCal-Checklist.pdf#page=5)
+
+Test the **ring alone, off camera**. The engraved 25 identifies the socket. The bars change thread clearance. All three use the same 35.0 mm sleeve and replace the V4 carrier.
+
+- [ ] Verify the small end's diameter and pitch with a gauge or a square side photo beside a ruler. The print assumes **M25 × 0.75**. At this pitch three consecutive peaks span 1.50 mm. If the pitch differs or is uncertain, stop and record why.
+
+| Measurement | Value or photo ID |
+|---|---|
+| Date, ring model and print file | — |
+| Material, nozzle and layer height | — |
+| Male thread diameter / pitch in mm | — / — |
+| Method and reference photos | — |
+| Widest ring diameter in mm | — |
+| Seating shoulder to front rim / stem tip in mm | — / — |
+
+- [ ] Start with **25 III**. Hold the small end square to the flat face that touched the print bed. Back up gently to find the thread start, then turn clockwise with fingertips. Count turns from pickup. Stop at binding, tilt, skipping or shavings. Try II, then I, only if the previous fit seats but rocks.
+
+| Print | Turns | Flush, play, release or stop / skip reason | Photo ID | Verdict |
+|---|---:|---|---|---|
+| 25 III | — | — | — | — |
+| 25 II | — | — | — | — |
+| 25 I | — | — | — | — |
+
+- [ ] Repeat the best fit twice. Continue only if the shoulder sits flush without play and the ring releases cleanly each time.
+
+| Print | Repeat 1 · turns and release | Repeat 2 · turns and release | Decision and evidence |
+|---|---|---|---|
+| — | — | — | — |
+
+- [ ] Try the **empty** print on the camera with the raised arc toward the finder. Stop if it moves or tilts. Remove it. Fit the ring to the print off camera and measure how far the stem extends past the back of the 4 mm face. Note any recess if it sits inside.
+
+**If the lens hasn't arrived, pause here.** Save the ring result as Partial and leave the optical checks open.
+
+- [ ] With the lens available, measure it in section 1 and check the 37 mm metal pairing in section 2. Recheck projection with the ring and lens together, off camera. Account for motion and measurement uncertainty. Stop if clearance to the glass or bezel is uncertain.
+
+| M25 setup | Rear projection from back face (mm) | Minimum gap (mm) and method | Photo IDs and next step |
+|---|---|---|---|
+| Ring alone | — | — | — |
+| Ring with SoCal | — | — | — |
+
+Use sections 3 and 4 for the supported assembly after both joints pass. Skip the direct V4 rows if you only have M25. Keep the V4.3 seals off this print.
+
 ## 2. Test threads off camera
 
 - [ ] Check the SoCal pitch with a gauge or explicit specification. A 37 mm label or a successful printed plug test alone cannot confirm 0.75 mm. Record any unverified pitch. Skip incompatible pairs and stop if the thread does not start freely.
-- [ ] Inspect the threads. Try the printed pilot in V4.1 III first. It felt best in the earlier plastic test. Check the B&H part only in a compatible pairing.
-- [ ] Compare the metal stem with the [rear taper](../37mm.md#direct-threads). The opening narrows at **2.875 mm**. The pilot has a narrow tip. Check a longer full-width stem for interference before turning it.
+- [ ] Inspect the threads. For M25, test the SoCal in the ring's 37 mm socket off camera. For direct V4, try the printed pilot in V4.1 III first. It felt best in the earlier plastic test.
+- [ ] **V4.1–V4.3 only.** Compare the metal stem with the [rear taper](../37mm.md#direct-threads). The opening narrows at **2.875 mm**. The pilot has a narrow tip. Check a longer full-width stem for interference before turning it.
 - [ ] Hold each pair square, turn gently backward until the start drops, then clockwise with fingertips. Count turns from pickup. Stop at resistance. Check the shoulder all around, feel for play and inspect for debris after removal. Try II and I only if needed.
 
 | Pair | Turns | Flush, play, release or stop reason | Verdict |
@@ -46,7 +97,12 @@ Use GitHub’s pencil to edit this log. Change `[ ]` to `[x]` for **checks perfo
 | SoCal → V4.2 scalloped III | — | — | — |
 | SoCal → V4.3 seal carrier | — | — | — |
 
-**Repeat the best direct fit twice.** Proceed only if the SoCal seats flush and releases cleanly each time, with no binding, skipping, bottoming or rocking. If none qualifies, save a close-up of the gap or damage and skip the assembled tests.
+**Repeat the best fit for each route twice.** Proceed only if the SoCal seats flush and releases cleanly each time, with no binding, skipping, bottoming or rocking. If a route fails, save a close-up and skip its assembled tests. For M25, [record the combined projection](#m25-step-up-ring) before fitting the assembly.
+
+| Lens pairing | Repeat 1 · turns and release | Repeat 2 · turns and release | Verdict and photo ID |
+|---|---|---|---|
+| SoCal in metal ring | — | — | — |
+| SoCal in direct V4, variant — | — | — | — |
 
 ## 3. Check the camera fit
 
@@ -56,34 +112,38 @@ Use GitHub’s pencil to edit this log. Change `[ ]` to `[x]` for **checks perfo
 
 | Print and seal | Minimum gap (mm) and method | Depth from barrel rim (mm) | Photos and fit notes |
 |---|---|---|---|
-| — | — | — | — |
+| M25 + ring, variant — | — | — | — |
+| Direct V4, variant and seal — | — | — | — |
 
 ## 4. Compare the images
 
 - [ ] Keep the camera position, target distance, light and mode fixed. Shoot each pair bare first, then with the same supported assembly. Keep flash off except for the flash pair. Skip flash if the assembly blocks it. Record any automatic exposure changes.
 - [ ] Look through the finder from the same eye position before and after fitting. Note how much of the bottom edge disappears and compare framing with the saved image.
 
-| Shot | Bare file | SoCal file | What changed? |
-|---|---|---|---|
-| Grid or door frame | — | — | Added coverage, curvature and centering — |
-| Evenly lit wall | — | — | Full circle, clipped edges or uneven corner shading — |
-| Detailed subject near and far | — | — | Center and edge sharpness, usable focus distance — |
-| Viewfinder framing | — | — | Obstruction and mismatch with saved frame — |
-| Wall with flash on | — | — | New shadow, flare or reflection — |
-| Real scene | — | — | Favorite frame and whether the distortion works — |
+| Shot | Bare file | M25 + ring + SoCal | Direct V4 + SoCal | What changed? |
+|---|---|---|---|---|
+| Grid or door frame | — | — | — | Coverage, curvature and centering — |
+| Evenly lit wall | — | — | — | Full circle, clipping or uneven shading — |
+| Near detail | — | — | — | Center and edges, closest usable focus — |
+| Distant detail | — | — | — | Center and edge sharpness — |
+| Viewfinder framing | — | — | — | Obstruction and mismatch with saved frame — |
+| Wall with flash on | — | — | — | New shadow, flare or reflection — |
+| Real scene | — | — | — | Favorite frame and distortion — |
 
 ## 5. Isolate side light
 
-- [ ] Use the **same V4.3 carrier** for every row. Aim at a dark, textured subject with flash off. Keep a lamp just outside the frame. Hold its distance and angle fixed for each side.
-- [ ] Shoot unsealed, then shade only the seams with an opaque card. Keep light on the front glass unchanged and the card out of frame. Compare [TPU 85A seals](../37mm.md#seal-and-adhesive-test) A and B one at a time. Stop if either lifts the mount.
+- [ ] Use the same carrier within each comparison. Aim at a dark, textured subject with flash off. Keep a lamp just outside the frame. Hold its distance and angle fixed for each side.
+- [ ] Shoot unsealed, then shade only the seams with an opaque card. Keep light on the front glass unchanged and the card out of frame. For V4.3 only, compare [TPU 85A seals](../37mm.md#seal-and-adhesive-test) A and B one at a time. Stop if either lifts the mount.
 - [ ] Repeat from the other side. Repeat any suspicious pair with matched exposure if possible. Mark ambiguous changes inconclusive.
 
-| V4.3 setup | Lamp left file | Lamp right file | Haze, contrast loss, gap or tilt |
+| Setup | Lamp left file | Lamp right file | Haze, contrast loss, gap or tilt |
 |---|---|---|---|
-| Open seams | — | — | — |
-| Open seams shaded by card | — | — | — |
-| Seal A alone | — | — | — |
-| Seal B alone | — | — | — |
+| M25 · open seams | — | — | — |
+| M25 · seams shaded by card | — | — | — |
+| V4.3 · open seams | — | — | — |
+| V4.3 · seams shaded by card | — | — | — |
+| V4.3 · seal A alone | — | — | — |
+| V4.3 · seal B alone | — | — | — |
 
 If shading the seams repeatedly restores contrast, investigate side light. A fixed dark border that persists when shaded may be vignetting. Record “no leak observed under these conditions” only when the comparison supports it.
 
@@ -92,10 +152,11 @@ If shading the seams repeatedly restores contrast, investigate side light. A fix
 | Decision | Finding and evidence |
 |---|---|
 | SoCal and B&H part compatibility | — |
+| Best M25 fit, repeatability and rear clearance | — |
 | Best direct carrier, or why none passed | — |
 | Finder, flash and fisheye quality | — |
 | Side light and preferred seal, if any | — |
 | Next change or repeat test | — |
 
-- [ ] Set the status to **Partial**, **Stopped** or **Complete**. Save paired images in a `socal-01/` folder beside this file. Use links like `[Grid](socal-01/grid-socal.jpg)` in the tables. Remove location metadata before publishing.
+- [ ] Update the overall status and ring trial separately. Use **Partial**, **Stopped** or **Complete** for tests you started. Remove location metadata before publishing. Save images in a `socal-01/` folder beside this file and link them in the tables. Include the setup in filenames, such as `grid-bare.jpg`, `grid-m25-iii.jpg` and `grid-v41-iii.jpg`.
 - [ ] Update only the [open tests](../../README.md#open-tests) supported by the evidence. Keep attachment strength, long-term retention and Moment fit open. A supported dry fit cannot establish them.
