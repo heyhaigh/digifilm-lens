@@ -26,7 +26,8 @@ A printable way to explore fisheye converters on a fixed-lens DigiFilm camera. A
 | Full 25 mm carrier | [M25-B](downloads/DigiFilm-M25-B.zip) | Print `DigiFilm-M25-B-Carrier.stl` flat face down, **25 B** and sleeve up. [Try the ring alone](docs/37mm.md#m25-step-up-ring) from the bed side. |
 | Direct 37 mm threads | [V4.1](downloads/DigiFilm-4.1.zip) | `DigiFilm_V41_Test_Plate.stl` includes three carriers and the pilot plug. Start with III off camera. |
 | Scalloped grip | [V4.2](downloads/DigiFilm-4.2.zip) | `DigiFilm_V42_Scalloped_M37_III.stl` uses the V4.1 III thread. |
-| Side light | [V4.3](downloads/DigiFilm-4.3.zip) | Print the PLA carrier and TPU 85A seal A separately. Compare with seal B. |
+| M25-B side shields | [TPU Band 01](downloads/DigiFilm-M25-B-Band-01.zip) | [Fit guide and paper template](docs/DigiFilm-M25-B-Band-Guide.pdf) · Test on the existing M25-B. |
+| V4.3 side light | [V4.3](downloads/DigiFilm-4.3.zip) | Print the PLA carrier and TPU 85A seal A separately. Compare with seal B. |
 | Moment T-Series | [V3B](downloads/DigiFilm-3B.zip) and [V4](downloads/DigiFilm-4.zip) | Try `Socket_test.stl` first, then check `DigiFilm_V4_Moment35.stl` separately. |
 
 **Sleeve size and thread fit are separate.** V2.2 labels give the sleeve diameter in millimeters. I, II and III vary the thread clearance while keeping a 35.0 mm sleeve. The original M25 kit marks the largest clearance with **III**. The new mount is engraved **25 B**. The A/B/C test rings stay off the camera.
@@ -105,6 +106,7 @@ Each link opens a version ZIP. Git commits reconstruct the design milestones fro
 
 | Version | Change |
 |---|---|
+| [M25-B Band 01](downloads/DigiFilm-M25-B-Band-01.zip) | Pair two side flaps with one removable stretch band. Physical tests pending. |
 | [M25-B](downloads/DigiFilm-M25-B.zip) | Transfer the B test bore into the 35 mm scalloped carrier and engrave **25 B** on the camera side |
 | [M25 A/B/C](downloads/DigiFilm-M25-ABC.zip) | Compare a smooth bore, the 25 III entry and a longer guide on one plate |
 | [M25](downloads/DigiFilm-M25.zip) | Test three female M25 × 0.75 clearances for a 25–37 mm metal step-up ring on the scalloped carrier |

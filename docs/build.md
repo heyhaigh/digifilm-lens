@@ -23,7 +23,7 @@ python tools/check_downloads.py
 python tools/check_fit.py
 ```
 
-- [check_downloads.py](../tools/check_downloads.py) reads 17 ZIPs in place. It checks archive integrity, the presence of instructions, local file links, copies of the V4 and M25 scripts and an inventory of 68 printable files containing 106 solids. Counts include copies on plates. Each solid must be closed, consistently wound, positive in volume and resting on Z = 0.
+- [check_downloads.py](../tools/check_downloads.py) reads 18 ZIPs in place. It checks archive integrity, the presence of instructions, local file links, copies of the V4 and M25 scripts and an inventory of 69 printable files containing 107 solids. Counts include copies on plates. Each solid must be closed, consistently wound, positive in volume and resting on Z = 0.
 - [check_fit.py](../tools/check_fit.py) moves the V4.1 plug along the modeled 0.75 mm pitch in 30° steps from seated to fully withdrawn. It checks 53 positions in each of V4.1 I, II and III, V4.2 III and V4.3 III. A half-turn without axial travel must cause interference in each socket. This control catches oversized smooth holes that would pass a clearance test.
 - The same script checks each TPU seal for collisions with the V4.3 carrier in its intended position. It does not model the camera body or deformation.
 
@@ -41,6 +41,10 @@ python tools/test_m25_abc.py build/m25-abc
 ```
 
 A checks the smooth bore. B repeats the original 25 III entry on both faces. C retains the same thread and clearance with a 0.625 mm unthreaded lead and a 0.5 mm ramp. The [physical comparison](tests/socal-01.md#m25-entry-test) is separate from the digital checks.
+
+### M25-B Band 01
+
+Run `python src/make_m25_band.py downloads/DigiFilm-M25-B.zip build/band` to generate the [removable band](../downloads/DigiFilm-M25-B-Band-01.zip). The check compares the rim with the actual carrier STL, samples 36 sections and tests aligned and misaligned positions. The fitted model assumes uniform stretch. Grip, camera contact and light blocking require physical tests.
 
 ### M25-B full carrier
 
@@ -113,6 +117,7 @@ Extract each version into its **own scratch folder**. Run the commands in that f
 | V4.2 | `python build.py` | Scalloped III |
 | V4.3 | `python build.py` | PLA III and two TPU seals |
 | M25 | `python source/make_m25.py rebuilt`, `python source/test_threads.py rebuilt` | Three scalloped carriers and a combined plate, then a digital thread check |
+| M25-B Band 01 | `python make_m25_band.py DigiFilm-M25-B.zip build` with the separate carrier ZIP | One TPU band |
 | M25-B | See the [offline commands](#m25-b-offline-rebuild) below | One carrier marked **25 B** |
 | M25 A/B/C | `python source/make_m25_abc.py rebuilt`, `python source/test_m25_abc.py rebuilt` | One plate of three rings, then a digital check of both entries |
 
