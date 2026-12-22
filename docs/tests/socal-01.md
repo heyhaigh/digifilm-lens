@@ -2,7 +2,7 @@
 
 **Status — Partial** · [Printable PDF](DigiFilm-SoCal-Checklist.pdf) · [37 mm guide](../37mm.md) · [Open tests](../../README.md#open-tests)
 
-The [first ring trial](#first-m25-trial) stopped at thread engagement. [A/B/C results](#m25-entry-test) are pending. The SoCal lens, clearance, image quality and side light tests remain open.
+**B gave the best entry in the [A/B/C comparison](#m25-entry-test).** The next test is the [M25-B full carrier](#m25-step-up-ring). The SoCal lens, clearance, image quality and side light tests remain open.
 
 Can the SoCal seat squarely, stay clear of the DigiFilm glass and give us a centered fisheye image with a usable viewfinder?
 
@@ -14,7 +14,7 @@ Can the SoCal seat squarely, stay clear of the DigiFilm glass and give us a cent
 | Hardware | Start here | Printed sheet |
 |---|---|---|
 | Sensei 25–37 mm ring alone | [M25 entry test](#m25-entry-test) with the [A/B/C plate](../../downloads/DigiFilm-M25-ABC.zip) | Page 6 works on its own |
-| Ring and a full [M25 carrier](../../downloads/DigiFilm-M25.zip) | [Carrier retest](#m25-step-up-ring) after the entry check | Page 5 |
+| Ring and [M25-B](../../downloads/DigiFilm-M25-B.zip) | [Full carrier test](#m25-step-up-ring) with the metal ring alone | Page 5 |
 | Direct SoCal lens and V4 carrier | [Measure the lens](#1-unpack-and-measure), then test the V4.1 pilot and the lens separately. Leave the ring out. | Pages 1–4 |
 
 Set out calipers, a ruler and a pitch gauge if available. For photos, add a grid, desk lamp and opaque card. Only V4.3 takes the two TPU seals. Use separate copies of pages 2–4 for each lens setup.
@@ -55,9 +55,23 @@ The print showed uneven threads and a possible snag near the lower left of the b
 
 ## M25 entry test
 
-**Pending** · [Download A/B/C](../../downloads/DigiFilm-M25-ABC.zip) · [Printable sheet, page 6](DigiFilm-SoCal-Checklist.pdf#page=6)
+**Partial · B selected** · [Download A/B/C](../../downloads/DigiFilm-M25-ABC.zip) · [Printable sheet, page 6](DigiFilm-SoCal-Checklist.pdf#page=6)
 
-Use the **25 mm male end only**, with the camera and lens set aside. Keep this table for the first plate and copy it for each repeat. The top has the engraved letter. The bed side is the opposite face. Both faces of these test rings are designed for entry.
+| Piece | Reported fit with the Sensei ring | Interpretation |
+|---|---|---|
+| A · smooth 25.44 mm bore | Felt too big. No entry face specified. | A checks slip only. The bore has no threads to retain the ring. |
+| **B · 25 III entry on both faces** | **Screwed in easily, seated completely flush and had no wobble. The build-plate side worked better.** | Best initial fit. Selected for the full mount. |
+| C · longer guide | No separate observation reported. | No verdict recorded. |
+
+- [x] Compare the test pieces and choose a thread profile.
+- [x] Identify which entry face worked better on B.
+- [ ] Confirm clean removal and repeatability. The first report did not include turn counts, release behavior or separate results for each face.
+
+B has the same bed-side entry as the original 25 III. The small test and [first carrier trial](#first-m25-trial) gave different results. We have not isolated the cause or confirmed the metal pitch independently.
+
+### Repeat the A/B/C comparison
+
+Use the **25 mm male end only**, with the camera and lens set aside. The top has the engraved letter. The bed side is the opposite face. Both faces of these test rings are designed for entry. The settings below are a suggested starting point. Copy the blank tables for each new run.
 
 - [ ] Print `DigiFilm-M25-Lead-In-ABC.stl` flat, lettering up, at 100% in mm. Start with a 0.4 mm nozzle, 0.08 mm layers, four walls and no supports. Use only an outer brim if needed.
 - [ ] Let the plate cool. Inspect both lips, the seam and the first thread. Photograph any ridges or loose strands before removing loose debris. Check the metal stem for plastic from earlier attempts.
@@ -80,20 +94,15 @@ Use the **25 mm male end only**, with the camera and lens set aside. Keep this t
 | C | Top | — | — | — |
 | C | Bed | — | — | — |
 
-**Interpret the comparison.** A only checks slip. If the bed side alone catches, inspect for a lip on the first layer. If C starts more easily than B on the same face, try the longer guide on a future carrier. If both bind, recheck the pitch and inspect the printed threads. A separate 0.2 mm nozzle trial at 0.06 mm layers can help assess print detail. Record it as a new run because both settings change.
-
-| Decision | Notes |
-|---|---|
-| Which face and entry worked best? | — |
-| What stopped the others, and what should change? | — |
+If only the bed side catches, inspect for a lip on the first layer. If the threads are rough, record a separate run with a 0.2 mm nozzle at 0.06 mm layers. Both settings change. Keep the original results above for comparison.
 
 ## M25 step-up ring
 
-**Full-carrier retest pending** · [Print and fit guide](../37mm.md#m25-step-up-ring) · [PDF, page 5](DigiFilm-SoCal-Checklist.pdf#page=5)
+**M25-B · Physical test pending** · [Download the carrier](../../downloads/DigiFilm-M25-B.zip) · [Fit guide](../37mm.md#m25-step-up-ring) · [PDF, page 5](DigiFilm-SoCal-Checklist.pdf#page=5)
 
-Keep the [first results](#first-m25-trial) above. Use the blank rows below for a fresh run. If B works from the bed side, retest the matching 25 III carrier. If only C works, the original carriers still lack that entry. Keep the assembly off the camera until a full carrier passes.
+The new mount uses the exact B bore in a scalloped 35.0 mm carrier. The small test piece passed the initial seating check. The full carrier must pass its own test before camera use.
 
-Test the **ring alone, off camera**. The engraved 25 identifies the socket. The bars change thread clearance. All three use the same 35.0 mm sleeve and replace the V4 carrier.
+- [ ] Print `DigiFilm-M25-B-Carrier.stl` at 100% in mm with the flat face on the bed, sleeve and **25 B** engraving up. Match the settings that worked for B. Let it cool. Check the bore and metal stem for debris, rough threads and a lip around the opening.
 
 - [ ] Measure the small end's outside diameter and verify pitch with a pitch gauge or a clear measurement across several crests. The print assumes **M25 × 0.75**. At this pitch three consecutive peaks span 1.50 mm. If the pitch differs or is uncertain, stop and record why.
 
@@ -106,19 +115,14 @@ Test the **ring alone, off camera**. The engraved 25 identifies the socket. The 
 | Widest ring diameter in mm | — |
 | Seating shoulder to front rim / stem tip in mm | — / — |
 
-- [ ] Start with **25 III**. Hold the small end square to the flat face that touched the print bed. Back up gently to find the thread start, then turn clockwise with fingertips. Count turns from pickup. Stop at binding, tilt, skipping or shavings. Try II, then I, only if the previous fit seats but rocks.
+- [ ] **Ring alone, off camera.** Start the 25 mm end square to the flat face that touched the print bed. Back up gently to find the thread, then turn clockwise with fingertips. Count turns from pickup. Stop at binding, tilt, skipping or plastic shavings.
+- [ ] Check the shoulder all the way around. Require a flush seat, no wobble and clean removal. If the first attempt passes, repeat twice. Stop at the first failure and record where it caught.
 
-| Print | Turns | Flush, play, release or stop / skip reason | Photo ID | Verdict |
+| M25-B attempt | Turns | Flush and stable? | Release, debris or stop reason | Photo ID / verdict |
 |---|---:|---|---|---|
-| 25 III | — | — | — | — |
-| 25 II | — | — | — | — |
-| 25 I | — | — | — | — |
-
-- [ ] Repeat the best fit twice. Continue only if the shoulder sits flush without play and the ring releases cleanly each time.
-
-| Print | Repeat 1 · turns and release | Repeat 2 · turns and release | Decision and evidence |
-|---|---|---|---|
-| — | — | — | — |
+| Initial | — | — | — | — |
+| Repeat 1 | — | — | — | — |
+| Repeat 2 | — | — | — | — |
 
 - [ ] Try the **empty** print on the camera with the raised arc toward the finder. Stop if it moves or tilts. Remove it. Fit the ring to the print off camera and measure how far the stem extends past the back of the 4 mm face. Note any recess if it sits inside.
 
@@ -166,7 +170,7 @@ Use sections 3 and 4 for the supported assembly after both joints pass. Skip the
 
 | Print and seal | Minimum gap (mm) and method | Depth from barrel rim (mm) | Photos and fit notes |
 |---|---|---|---|
-| M25 + ring, variant — | — | — | — |
+| M25-B + ring | — | — | — |
 | Direct V4, variant and seal — | — | — | — |
 
 ## 4. Compare the images
@@ -206,11 +210,11 @@ If shading the seams repeatedly restores contrast, investigate side light. A fix
 | Decision | Finding and evidence |
 |---|---|
 | SoCal and B&H part compatibility | — |
-| Best M25 fit, repeatability and rear clearance | No original carrier passed. A/B/C comparison, repeatability and clearance pending. |
+| Best M25 fit, repeatability and rear clearance | B gave the best initial entry from the bed side. M25-B seating, release, repeats and clearance are pending. |
 | Best direct carrier, or why none passed | — |
 | Finder, flash and fisheye quality | — |
 | Side light and preferred seal, if any | — |
 | Next change or repeat test | — |
 
-- [ ] Update the overall status and ring trial separately. Use **Partial**, **Stopped** or **Complete** for tests you started. Remove location metadata before publishing. Save images in a `socal-01/` folder beside this file and link them in the tables. Include the setup in filenames, such as `grid-bare.jpg`, `grid-m25-iii.jpg` and `grid-v41-iii.jpg`.
+- [ ] Update the overall status and ring trial separately. Use **Partial**, **Stopped** or **Complete** for tests you started. Remove location metadata before publishing. Save images in a `socal-01/` folder beside this file and link them in the tables. Include the setup in filenames, such as `grid-bare.jpg`, `grid-m25-b.jpg` and `grid-v41-iii.jpg`.
 - [ ] Update only the [open tests](../../README.md#open-tests) supported by the evidence. Keep attachment strength, long-term retention and Moment fit open. A supported dry fit cannot establish them.
