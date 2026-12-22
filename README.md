@@ -84,10 +84,11 @@ If you only have the ring, start with the [M25 step-up ring test](docs/tests/soc
 
 ## Design history
 
-Each link opens a version ZIP. Git commits reconstruct the design milestones from saved outputs. V3A explores metal rings and V3B explores Moment sockets. In V2.2, A and B label sleeve shapes. In V4.3, they label seals.
+Each link opens a version ZIP. Git commits reconstruct the design milestones from saved outputs. V3A explores metal rings and V3B explores Moment sockets. In V2.2, A and B label sleeve shapes. In V4.3, they label seals. The M25 A/B/C letters identify test rings.
 
 | Version | Change |
 |---|---|
+| [M25 A/B/C](downloads/DigiFilm-M25-ABC.zip) | Compare a smooth bore, the 25 III entry and a longer guide on one plate |
 | [M25](downloads/DigiFilm-M25.zip) | Test three female M25 × 0.75 clearances for a 25–37 mm metal step-up ring on the scalloped carrier |
 | [4.3](downloads/DigiFilm-4.3.zip) | Compare two flexible side seals on a recessed PLA rim, one at a time |
 | [4.2](downloads/DigiFilm-4.2.zip) | Scallop the outer edge of the III carrier |
@@ -108,7 +109,7 @@ Each link opens a version ZIP. Git commits reconstruct the design milestones fro
 
 [Build instructions and checks](docs/build.md) cover every download. Use the [M25 generator](src/make_m25.py) for the step-up ring or the [V4 generator](src/threaded.py) for V4.1 through V4.3. Each ZIP also contains its own scripts.
 
-The [archive check](tools/check_downloads.py) inspects 66 printable files across 15 ZIPs, including plates. The [M25 check](tools/test_threads.py) samples three sockets against a virtual stem. The [V4 fit check](tools/check_fit.py) simulates the V4.1 pilot in five sockets and checks each seal against the V4.3 carrier. These checks cannot establish printed tolerances, light sealing or lens retention.
+The [archive check](tools/check_downloads.py) inspects 67 printable files across 16 ZIPs, including plates. Separate checks cover the [A/B/C plate](tools/test_m25_abc.py), the [three M25 carriers](tools/test_threads.py) and the [V4 threads and seals](tools/check_fit.py). These checks cannot establish printed tolerances, light sealing or lens retention.
 
 ## Credits
 

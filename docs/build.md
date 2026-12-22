@@ -23,13 +23,24 @@ python tools/check_downloads.py
 python tools/check_fit.py
 ```
 
-- [check_downloads.py](../tools/check_downloads.py) reads 15 ZIPs in place. It checks archive integrity, the presence of instructions, local file links, copies of the V4 and M25 scripts and an inventory of 66 printable files containing 102 solids. Counts include copies on plates. Each solid must be closed, consistently wound, positive in volume and resting on Z = 0.
+- [check_downloads.py](../tools/check_downloads.py) reads 16 ZIPs in place. It checks archive integrity, the presence of instructions, local file links, copies of the V4 and M25 scripts and an inventory of 67 printable files containing 105 solids. Counts include copies on plates. Each solid must be closed, consistently wound, positive in volume and resting on Z = 0.
 - [check_fit.py](../tools/check_fit.py) moves the V4.1 plug along the modeled 0.75 mm pitch in 30° steps from seated to fully withdrawn. It checks 53 positions in each of V4.1 I, II and III, V4.2 III and V4.3 III. A half-turn without axial travel must cause interference in each socket. This control catches oversized smooth holes that would pass a clearance test.
 - The same script checks each TPU seal for collisions with the V4.3 carrier in its intended position. It does not model the camera body or deformation.
 
 A pass cannot establish real thread fit, lens retention, compression, optical alignment or light sealing. See [open tests](../README.md#open-tests) before trying hardware.
 
 ## Build the threaded versions
+
+### M25 entry test
+
+The [A/B/C ZIP](../downloads/DigiFilm-M25-ABC.zip) contains the original plate, the [generator](../src/make_m25_abc.py), its shared M25 geometry and the [plate check](../tools/test_m25_abc.py). Run from the repository root after installing the dependencies above.
+
+```sh
+python src/make_m25_abc.py build/m25-abc
+python tools/test_m25_abc.py build/m25-abc
+```
+
+A checks the smooth bore. B repeats the original 25 III entry on both faces. C retains the same thread and clearance with a 0.625 mm unthreaded lead and a 0.5 mm ramp. The [physical comparison](tests/socal-01.md#m25-entry-test) is separate from the digital checks.
 
 ### M25 step-up ring
 
@@ -91,6 +102,7 @@ Extract each version into its **own scratch folder**. Run the commands in that f
 | V4.2 | `python build.py` | Scalloped III |
 | V4.3 | `python build.py` | PLA III and two TPU seals |
 | M25 | `python source/make_m25.py rebuilt`, `python source/test_threads.py rebuilt` | Three scalloped carriers and a combined plate, then a digital thread check |
+| M25 A/B/C | `python source/make_m25_abc.py rebuilt`, `python source/test_m25_abc.py rebuilt` | One plate of three rings, then a digital check of both entries |
 
 The print geometry is the same as in the earlier downloads. The rebuild scripts and notes have been revised. New 3MF exports can have different internal identifiers.
 

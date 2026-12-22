@@ -19,7 +19,7 @@ INVENTORY = {
     "1": (6, 10), "2": (4, 6), "2-engraved": (4, 6), "2.1": (4, 6),
     "2.2": (8, 15), "3A": (3, 3), "3A.2": (4, 6), "3B": (5, 8),
     "3B.1": (6, 6), "clearance": (1, 3), "4": (7, 12), "4.1": (6, 11),
-    "4.2": (1, 1), "4.3": (3, 3), "M25": (4, 6),
+    "4.2": (1, 1), "4.3": (3, 3), "M25": (4, 6), "M25-ABC": (1, 3),
 }
 
 
@@ -96,6 +96,12 @@ def run(root):
     sources["DigiFilm-M25.zip"] = {
         "source/make_m25.py": root / "src" / "make_m25.py",
         "source/test_threads.py": root / "tools" / "test_threads.py",
+    }
+    sources["DigiFilm-M25-ABC.zip"] = {
+        "source/make_m25.py": root / "src" / "make_m25.py",
+        "source/make_m25_abc.py": root / "src" / "make_m25_abc.py",
+        "source/test_m25_abc.py": root / "tools" / "test_m25_abc.py",
+        "source/requirements.txt": root / "requirements.txt",
     }
     for path, expected in archives.items():
         if path not in links:
