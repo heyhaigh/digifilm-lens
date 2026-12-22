@@ -16,16 +16,19 @@ A printable way to explore fisheye converters on a fixed-lens DigiFilm camera. A
 
 **Check the camera fit first.** Download [V2.2](downloads/DigiFilm-2.2.zip) and print `DigiFilm_V2_2_B_Plate.stl`. Try **b35.2 → b35.1 → b35.0** with the arc toward the viewfinder. Move down a size only if the gauge seats freely and still has play. Stop at resistance. The 35.0 mm sleeve worked best on the test camera.
 
-**If b35.0 binds, skip the V4 family on your camera.** Scaling the whole part changes the thread pitch or bayonet dimensions. [V3B.1](downloads/DigiFilm-3B.1.zip) offers larger sleeves for Moment. Even if b35.0 fits, check the empty V4 carrier again because it wraps farther around the barrel.
+**If b35.0 binds, skip V4 and M25 on your camera.** Scaling the whole part changes the thread pitch or bayonet dimensions. [V3B.1](downloads/DigiFilm-3B.1.zip) offers larger sleeves for Moment. Even if b35.0 fits, check each empty carrier again because it wraps farther around the barrel.
+
+**Have the Sensei 25–37 mm step-up ring?** Start with the [M25 kit](downloads/DigiFilm-M25.zip). The small end screws into the print, leaving the metal 37 mm socket facing out. For a direct lens fit, use the V4 threaded carrier without the ring. These are separate mounts.
 
 | Next test | Download | What to print |
 |---|---|---|
-| 37 mm threads | [V4.1](downloads/DigiFilm-4.1.zip) | `DigiFilm_V41_Test_Plate.stl` includes three carriers and the pilot plug. Start with III off camera. |
+| 25 mm step-up ring | [M25](downloads/DigiFilm-M25.zip) | `DigiFilm_M25x075_Plate.stl` has all three mounts. Start with **25 III** and the ring alone, off camera. [Fit instructions](docs/37mm.md#m25-step-up-ring) |
+| Direct 37 mm threads | [V4.1](downloads/DigiFilm-4.1.zip) | `DigiFilm_V41_Test_Plate.stl` includes three carriers and the pilot plug. Start with III off camera. |
 | Scalloped grip | [V4.2](downloads/DigiFilm-4.2.zip) | `DigiFilm_V42_Scalloped_M37_III.stl` uses the V4.1 III thread. |
 | Side light | [V4.3](downloads/DigiFilm-4.3.zip) | Print the PLA carrier and TPU 85A seal A separately. Compare with seal B. |
 | Moment T-Series | [V3B](downloads/DigiFilm-3B.zip) and [V4](downloads/DigiFilm-4.zip) | Try `Socket_test.stl` first, then check `DigiFilm_V4_Moment35.stl` separately. |
 
-**Sleeve size and thread fit are separate.** V2.2 labels give the sleeve diameter in millimeters. I, II and III vary the thread clearance while keeping a 35.0 mm sleeve. V4.1 III felt best with the printed plug. The SoCal lens still needs a metal fit test.
+**Sleeve size and thread fit are separate.** V2.2 labels give the sleeve diameter in millimeters. I, II and III vary the thread clearance while keeping a 35.0 mm sleeve. V4.1 III felt best with the printed plug. On M25, the engraved **25** identifies the socket and **III** gives the most clearance. The Sensei pitch and both metal fits still need physical checks.
 
 On GitHub, open a ZIP and choose **Download raw file**. Extract it and read the included notes. Import one plate or the individual parts at 100% in millimeters. [Follow the 37 mm fit test](docs/37mm.md#fit-test) or [check the Moment bayonet](docs/moment.md) before bringing the optic near the camera.
 
@@ -34,7 +37,7 @@ On GitHub, open a ZIP and choose **Download raw file**. Extract it and read the 
 | Part | Where it fits |
 |---|---|
 | [SoCal Cameras 37 mm 0.2× LO-PRO](https://socalcameras.com/products/socal-cameras-37mm-0-2x-lo-pro-fisheye-for-camcorders-new-black-1) | Target for the V4 series. The 37 mm diameter is listed. The 0.75 mm pitch and rear clearance need verification. |
-| [Sensei SUR-2537 aluminum 25–37 mm step-up ring at B&H](https://www.bhphotovideo.com/c/product/997649-REG/sensei_sur_2537_25_37mm_step_up_ring.html) | Metal insert candidate for V3A and V3A.2. The 25 mm male side faces the camera. Its 37 mm female side cannot test the V4 socket. |
+| [Sensei SUR-2537 aluminum 25–37 mm step-up ring at B&H](https://www.bhphotovideo.com/c/product/997649-REG/sensei_sur_2537_25_37mm_step_up_ring.html) | The new M25 carrier accepts a 25 mm male thread with an assumed 0.75 mm pitch. V3A and V3A.2 used smooth pockets. The ring's 37 mm female side cannot test the female V4 socket. |
 | [Moment 14 mm fisheye](https://www.shopmoment.com/products/14mm-fisheye-lens) · [Mobile lenses](https://www.shopmoment.com/collections/mobile-lenses) | Select T-Series for the separate bayonet experiment. Lens engagement and alignment are pending. |
 | [3M 9472LE double-sided transfer tape with 300LSE adhesive](https://www.3m.com/3M/en_US/p/d/b40071705/) | Industrial adhesive reference. The clear tape is 0.13 mm thick. Use a removable shim to check spacing during dry fits. [Seal test procedure](docs/37mm.md#seal-and-adhesive-test). |
 
@@ -60,6 +63,8 @@ V3A recessed the metal ring into a printed pocket. V3A.2 let the ring form most 
 
 V4 removed the metal ring by printing the female thread directly. V4.1 added a pilot to the plug to help start the thread squarely. The scalloped grip on that plug inspired the V4.2 rim.
 
+M25 keeps the V4.2 grip and replaces the center with a 25 mm through-thread. The goal is to leave the ring in place and swap lenses on metal threads. The ring sits on the 4 mm face, so measure the assembled depth and compare viewfinder obstruction with direct V4. The recessed-ring estimates above apply only to V3A and V3A.2.
+
 ### What the prints taught us
 
 On the test camera, 35.2 mm had some travel. A 35.0 mm bore and 5 mm central sleeve depth gave the best fit. A longer wrap hit the curved housing, so the B profile tapers toward the ends. The V4.1 sleeve wraps 153° around the barrel, compared with 144° for V2.2. The original V4 threads were hard to start. With the V4.1 pilot plug, II and III engaged and III felt most secure. That result covers printed parts only. Metal thread fit, optical alignment, long-term attachment, light sealing and viewfinder clearance with an actual converter remain open.
@@ -68,7 +73,8 @@ On the test camera, 35.2 mm had some travel. A 35.0 mm bore and 5 mm central sle
 
 [**SoCal 0.2× and 37 mm hardware · Test 01**](docs/tests/socal-01.md) covers the B&H part, metal thread fit, viewfinder obstruction, paired photos and side light with both TPU seals.
 
-- [ ] **Side light leaks** — Compare an unsealed mount, gasket A, gasket B and temporarily shaded seams under the same side lighting. Check flare and contrast.
+- [ ] **M25 ring fit** — Verify the male pitch, test the ring alone in 25 III and repeat the best fit twice. Check rear clearance again with the lens attached.
+- [ ] **Side light leaks** — Compare open and shaded seams on each mount. Try gaskets A and B separately on V4.3 only. Check flare and contrast.
 - [ ] **Real metal threads** — Measure the SoCal pitch and rear projection. Check for binding, wobble, bottoming and glass clearance.
 - [ ] **Moment bayonet** — Check tab engagement, release and optical centering with a supported T-Series lens.
 - [ ] **Image quality** — Compare focus, circular borders and corner shading against the bare camera. Check the finder and flash with each lens.
@@ -80,6 +86,7 @@ Each link opens a version ZIP. Git commits reconstruct the design milestones fro
 
 | Version | Change |
 |---|---|
+| [M25](downloads/DigiFilm-M25.zip) | Test three female M25 × 0.75 clearances for a 25–37 mm metal step-up ring on the scalloped carrier |
 | [4.3](downloads/DigiFilm-4.3.zip) | Compare two flexible side seals on a recessed PLA rim, one at a time |
 | [4.2](downloads/DigiFilm-4.2.zip) | Scallop the outer edge of the III carrier |
 | [4.1](downloads/DigiFilm-4.1.zip) | Add pilot plug, progressive thread entry and three clearance trials |
@@ -97,9 +104,9 @@ Each link opens a version ZIP. Git commits reconstruct the design milestones fro
 
 ## Rebuild and verify
 
-[Build instructions and checks](docs/build.md) cover every download. The [threaded generator](src/threaded.py) builds V4.1, V4.2 or V4.3 independently. Each ZIP also contains its own scripts.
+[Build instructions and checks](docs/build.md) cover every download. Use the [M25 generator](src/make_m25.py) for the step-up ring or the [V4 generator](src/threaded.py) for V4.1 through V4.3. Each ZIP also contains its own scripts.
 
-The [archive check](tools/check_downloads.py) inspects all 62 printable files across 14 downloads, including plates. The [fit check](tools/check_fit.py) simulates the V4.1 pilot in five sockets and checks each seal against the V4.3 carrier. These checks cannot establish printed tolerances, light sealing or lens retention.
+The [archive check](tools/check_downloads.py) inspects 66 printable files across 15 ZIPs, including plates. The [M25 check](tools/test_threads.py) samples three sockets against a virtual stem. The [V4 fit check](tools/check_fit.py) simulates the V4.1 pilot in five sockets and checks each seal against the V4.3 carrier. These checks cannot establish printed tolerances, light sealing or lens retention.
 
 ## Credits
 

@@ -19,7 +19,7 @@ INVENTORY = {
     "1": (6, 10), "2": (4, 6), "2-engraved": (4, 6), "2.1": (4, 6),
     "2.2": (8, 15), "3A": (3, 3), "3A.2": (4, 6), "3B": (5, 8),
     "3B.1": (6, 6), "clearance": (1, 3), "4": (7, 12), "4.1": (6, 11),
-    "4.2": (1, 1), "4.3": (3, 3),
+    "4.2": (1, 1), "4.3": (3, 3), "M25": (4, 6),
 }
 
 
@@ -36,12 +36,13 @@ def check_container(archive):
         raise ValueError(f"CRC error in {bad}")
 
 
-def check_archive(path, generator):
+def check_archive(path, sources):
     files = solids = 0
     with ZipFile(path) as archive:
         check_container(archive)
-        if generator is not None and archive.read("threaded.py") != generator:
-            raise ValueError("bundled threaded.py differs from src/threaded.py")
+        for member, source in sources.items():
+            if archive.read(member) != source.read_bytes():
+                raise ValueError(f"bundled {member} differs from {source.name} in the repo")
         notes = [n for n in archive.namelist() if n.lower() in ("readme.txt", "readme.md")]
         if not notes or not all(archive.read(n).decode("utf-8-sig").strip() for n in notes):
             raise ValueError("missing or empty README")
@@ -90,13 +91,17 @@ def run(root):
     changes = set((root / "downloads").glob("*.zip")) ^ archives.keys()
     if changes:
         raise ValueError(f"ZIP inventory mismatch: {sorted(p.name for p in changes)}")
-    generator = (root / "src" / "threaded.py").read_bytes()
+    shared = {"threaded.py": root / "src" / "threaded.py"}
+    sources = {f"DigiFilm-{v}.zip": shared for v in ("4.1", "4.2", "4.3")}
+    sources["DigiFilm-M25.zip"] = {
+        "source/make_m25.py": root / "src" / "make_m25.py",
+        "source/test_threads.py": root / "tools" / "test_threads.py",
+    }
     for path, expected in archives.items():
         if path not in links:
             raise ValueError(f"README.md is missing a link to {path.name}")
         try:
-            shared = path.stem in {"DigiFilm-4.1", "DigiFilm-4.2", "DigiFilm-4.3"}
-            counts = check_archive(path, generator if shared else None)
+            counts = check_archive(path, sources.get(path.name, {}))
         except Exception as exc:
             raise ValueError(f"{path.name}: {exc}") from exc
         if counts != expected:

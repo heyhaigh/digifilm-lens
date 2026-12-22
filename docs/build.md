@@ -23,13 +23,26 @@ python tools/check_downloads.py
 python tools/check_fit.py
 ```
 
-- [check_downloads.py](../tools/check_downloads.py) reads 14 ZIPs in place. It checks archive integrity, the presence of instructions, local file links, copies of the shared generator and an inventory of 62 printable files containing 96 solids. Counts include copies on plates. Each solid must be closed, consistently wound, positive in volume and resting on Z = 0.
+- [check_downloads.py](../tools/check_downloads.py) reads 15 ZIPs in place. It checks archive integrity, the presence of instructions, local file links, copies of the V4 and M25 scripts and an inventory of 66 printable files containing 102 solids. Counts include copies on plates. Each solid must be closed, consistently wound, positive in volume and resting on Z = 0.
 - [check_fit.py](../tools/check_fit.py) moves the V4.1 plug along the modeled 0.75 mm pitch in 30° steps from seated to fully withdrawn. It checks 53 positions in each of V4.1 I, II and III, V4.2 III and V4.3 III. A half-turn without axial travel must cause interference in each socket. This control catches oversized smooth holes that would pass a clearance test.
 - The same script checks each TPU seal for collisions with the V4.3 carrier in its intended position. It does not model the camera body or deformation.
 
 A pass cannot establish real thread fit, lens retention, compression, optical alignment or light sealing. See [open tests](../README.md#open-tests) before trying hardware.
 
 ## Build the threaded versions
+
+### M25 step-up ring
+
+The [M25 kit](../downloads/DigiFilm-M25.zip) includes three individual carriers, one combined plate and the same [generator](../src/make_m25.py) and [thread test](../tools/test_threads.py) as this repository. Run these commands from the repository root.
+
+```sh
+python src/make_m25.py build/m25
+python tools/test_threads.py build/m25
+```
+
+Generation uses Python 3.10 or later. The NumPy test samples the three individual STLs against a nominal 2.5 mm long M25 × 0.75 stem. The modeled stem must clear the helical path and interfere when rotated half a turn without axial travel. The real Sensei pitch and stem length still need measurement.
+
+### Direct V4
 
 Run any of these independently. The [shared generator](../src/threaded.py) writes to `build/v4.1`, `build/v4.2` or `build/v4.3` by default. Use `--out DIR` for a custom directory. Matching filenames will be replaced.
 
@@ -77,6 +90,7 @@ Extract each version into its **own scratch folder**. Run the commands in that f
 | V4.1 | `python build.py` | Three carriers, pilot and two plates |
 | V4.2 | `python build.py` | Scalloped III |
 | V4.3 | `python build.py` | PLA III and two TPU seals |
+| M25 | `python source/make_m25.py rebuilt`, `python source/test_threads.py rebuilt` | Three scalloped carriers and a combined plate, then a digital thread check |
 
 The print geometry is the same as in the earlier downloads. The rebuild scripts and notes have been revised. New 3MF exports can have different internal identifiers.
 
