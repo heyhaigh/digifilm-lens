@@ -105,6 +105,7 @@ Each link opens a version ZIP. Git commits reconstruct the design milestones fro
 
 | Version | Change |
 |---|---|
+| [M25-B](downloads/DigiFilm-M25-B.zip) | Transfer the B test bore into the 35 mm scalloped carrier and engrave **25 B** on the camera side |
 | [M25 A/B/C](downloads/DigiFilm-M25-ABC.zip) | Compare a smooth bore, the 25 III entry and a longer guide on one plate |
 | [M25](downloads/DigiFilm-M25.zip) | Test three female M25 × 0.75 clearances for a 25–37 mm metal step-up ring on the scalloped carrier |
 | [4.3](downloads/DigiFilm-4.3.zip) | Compare two flexible side seals on a recessed PLA rim, one at a time |
@@ -124,9 +125,9 @@ Each link opens a version ZIP. Git commits reconstruct the design milestones fro
 
 ## Rebuild and verify
 
-[Build instructions and checks](docs/build.md) cover every download. Use the [M25 generator](src/make_m25.py) for the step-up ring or the [V4 generator](src/threaded.py) for V4.1 through V4.3. Each ZIP also contains its own scripts.
+[Build instructions and checks](docs/build.md) cover every download. Use the [M25-B generator](src/make_m25_b.py) for the current step-up ring mount or the [V4 generator](src/threaded.py) for V4.1 through V4.3. Each ZIP also contains its own scripts.
 
-The [archive check](tools/check_downloads.py) inspects 67 printable files across 16 ZIPs, including plates. Separate checks cover the [A/B/C plate](tools/test_m25_abc.py), the [three M25 carriers](tools/test_threads.py) and the [V4 threads and seals](tools/check_fit.py). These checks cannot establish printed tolerances, light sealing or lens retention.
+The [archive check](tools/check_downloads.py) inspects 68 printable files across 17 ZIPs, including plates. Separate checks cover [M25-B](tools/test_m25_b.py), the [A/B/C plate](tools/test_m25_abc.py), the [three M25 carriers](tools/test_threads.py) and the [V4 threads and seals](tools/check_fit.py). These checks cannot establish printed tolerances, light sealing or lens retention.
 
 ## Credits
 

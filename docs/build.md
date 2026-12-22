@@ -23,7 +23,7 @@ python tools/check_downloads.py
 python tools/check_fit.py
 ```
 
-- [check_downloads.py](../tools/check_downloads.py) reads 16 ZIPs in place. It checks archive integrity, the presence of instructions, local file links, copies of the V4 and M25 scripts and an inventory of 67 printable files containing 105 solids. Counts include copies on plates. Each solid must be closed, consistently wound, positive in volume and resting on Z = 0.
+- [check_downloads.py](../tools/check_downloads.py) reads 17 ZIPs in place. It checks archive integrity, the presence of instructions, local file links, copies of the V4 and M25 scripts and an inventory of 68 printable files containing 106 solids. Counts include copies on plates. Each solid must be closed, consistently wound, positive in volume and resting on Z = 0.
 - [check_fit.py](../tools/check_fit.py) moves the V4.1 plug along the modeled 0.75 mm pitch in 30° steps from seated to fully withdrawn. It checks 53 positions in each of V4.1 I, II and III, V4.2 III and V4.3 III. A half-turn without axial travel must cause interference in each socket. This control catches oversized smooth holes that would pass a clearance test.
 - The same script checks each TPU seal for collisions with the V4.3 carrier in its intended position. It does not model the camera body or deformation.
 
@@ -42,7 +42,18 @@ python tools/test_m25_abc.py build/m25-abc
 
 A checks the smooth bore. B repeats the original 25 III entry on both faces. C retains the same thread and clearance with a 0.625 mm unthreaded lead and a 0.5 mm ramp. The [physical comparison](tests/socal-01.md#m25-entry-test) is separate from the digital checks.
 
-### M25 step-up ring
+### M25-B full carrier
+
+The [M25-B ZIP](../downloads/DigiFilm-M25-B.zip) contains the ready-to-print STL. To rebuild it, the [generator](../src/make_m25_b.py) reads the center bore from the [published A/B/C plate](../downloads/DigiFilm-M25-ABC.zip) and joins it to the scalloped carrier. The script checks the input plate’s SHA-256 before copying its triangles.
+
+```sh
+python src/make_m25_b.py downloads/DigiFilm-M25-ABC.zip build/m25-b
+python tools/test_m25_b.py downloads/DigiFilm-M25-ABC.zip build/m25-b
+```
+
+The [carrier check](../tools/test_m25_b.py) compares the inner surface with B and the outside with the original 25 III shell, checks for one closed solid and samples a virtual threaded stem. See [page 5 of the checklist](tests/DigiFilm-SoCal-Checklist.pdf#page=5) for the separate physical test.
+
+### Original M25 step-up ring
 
 The [M25 kit](../downloads/DigiFilm-M25.zip) includes three individual carriers, one combined plate and the same [generator](../src/make_m25.py) and [thread test](../tools/test_threads.py) as this repository. Run these commands from the repository root.
 
@@ -102,9 +113,22 @@ Extract each version into its **own scratch folder**. Run the commands in that f
 | V4.2 | `python build.py` | Scalloped III |
 | V4.3 | `python build.py` | PLA III and two TPU seals |
 | M25 | `python source/make_m25.py rebuilt`, `python source/test_threads.py rebuilt` | Three scalloped carriers and a combined plate, then a digital thread check |
+| M25-B | See the [offline commands](#m25-b-offline-rebuild) below | One carrier marked **25 B** |
 | M25 A/B/C | `python source/make_m25_abc.py rebuilt`, `python source/test_m25_abc.py rebuilt` | One plate of three rings, then a digital check of both entries |
 
 The print geometry is the same as in the earlier downloads. The rebuild scripts and notes have been revised. New 3MF exports can have different internal identifiers.
+
+### M25-B offline rebuild
+
+From the extracted M25-B folder with the dependencies installed, regenerate the reference plate in a scratch directory, then build and check the carrier.
+
+```sh
+python source/make_m25_abc.py reference
+python source/make_m25_b.py reference/DigiFilm-M25-Lead-In-ABC.stl rebuilt
+python source/test_m25_b.py reference/DigiFilm-M25-Lead-In-ABC.stl rebuilt
+```
+
+If the mesh exporter produces different plate bytes on your platform, use the original `DigiFilm-M25-ABC.zip` as the first argument to both M25-B scripts.
 
 ## Moment source
 
