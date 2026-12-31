@@ -2,7 +2,7 @@
 
 **Status — Partial** · [Printable PDF](DigiFilm-SoCal-Checklist.pdf) · [37 mm guide](../37mm.md) · [Open tests](../../README.md#open-tests)
 
-**B gave the best entry in the [A/B/C comparison](#m25-entry-test).** The [full M25-B](#m25-step-up-ring) accepted the ring and dry-fitted on the camera. The SoCal lens, clearance, image quality and side light tests remain open.
+**B gave the best entry in the [A/B/C comparison](#m25-entry-test).** The [full M25-B](#m25-step-up-ring) accepted the ring and dry-fitted on the camera. **[First SoCal images](#first-socal-photos) · Image quality failed.** Run the [focus and spacing comparison](#focus-and-spacing) next.
 
 Can the SoCal seat squarely, stay clear of the DigiFilm glass and give us a centered fisheye image with a usable viewfinder?
 
@@ -13,6 +13,7 @@ Can the SoCal seat squarely, stay clear of the DigiFilm glass and give us a cent
 
 | Hardware | Start here | Printed sheet |
 |---|---|---|
+| SoCal on M25-B with Sensei ring | [Compare center detail across six setups](#focus-and-spacing) | Page 8 |
 | Sensei 25–37 mm ring alone | [M25 entry test](#m25-entry-test) with the [A/B/C plate](../../downloads/DigiFilm-M25-ABC.zip) | Page 6 works on its own |
 | Ring and [M25-B](../../downloads/DigiFilm-M25-B.zip) | [Full carrier test](#m25-step-up-ring) with the metal ring alone | Page 5 |
 | M25-B with [Band 01](#m25-b-band-01) | Check grip and compare side lighting | Page 7 |
@@ -21,6 +22,44 @@ Can the SoCal seat squarely, stay clear of the DigiFilm glass and give us a cent
 Set out calipers, a ruler and a pitch gauge if available. For photos, add a grid, desk lamp and opaque card. Only V4.3 takes the two TPU seals. Use separate copies of pages 2–4 for each lens setup.
 
 Use GitHub’s pencil to edit this log. Change `[ ]` to `[x]` for **checks performed**, including failed attempts. Replace dashes with observations or filenames. Mark skipped tests and give the reason. Use **Pass**, **Fail**, **Inconclusive** or **Skipped** in the verdict column.
+
+## First SoCal photos
+
+**December 29, 2026** (camera date stamp) · DigiFilm, M25-B, Sensei SUR-2537 and SoCal 37 mm 0.2× LO-PRO. Open any image for the full frame.
+
+- [x] **Dry fit · Pass for assembly only.** The ring and converter fit on the supported mount. Thread pitch, minimum glass clearance and retention remain unverified.
+- [x] **First indoor images · Fail.** All four frames lack usable center detail. The bright point in 0176 appears as a disc. A bright area obscures much of 0177. Similar blur persists in 0178 and 0179.
+- [x] **Side light · Inconclusive.** No obvious leak was reported. The dark perimeter alone does not establish a leak or a successful seal. Repeat section 5 with shaded seams.
+
+| RETR0176 | RETR0177 |
+|---|---|
+| [![Trial RETR0176, blurred fisheye view](socal-01/RETR0176.webp)](socal-01/RETR0176.webp) | [![Trial RETR0177, blurred fisheye view](socal-01/RETR0177.webp)](socal-01/RETR0177.webp) |
+| **RETR0178** | **RETR0179** |
+| [![Trial RETR0178, blurred fisheye view](socal-01/RETR0178.webp)](socal-01/RETR0178.webp) | [![Trial RETR0179, blurred fisheye view](socal-01/RETR0179.webp)](socal-01/RETR0179.webp) |
+
+## Focus and spacing
+
+[Printable worksheet · page 8](DigiFilm-SoCal-Checklist.pdf#page=8)
+
+Defocus is plausible. We have no matching bare-camera control or measured lens gap for the first trial. Track sharpness separately from the dark border.
+
+- [ ] Stabilize the camera in daylight. Turn flash off. Keep the same mode, position and high-contrast target with large letters centered and distant detail behind it.
+- [ ] For B–E, remove the carrier and ring. Support the converter squarely and centered. Keep glass and metal clear of the camera optics. Skip any unsafe position. Use equal shims outside the image path. Record offsets from B, not glass-to-glass distances.
+- [ ] Take two frames per setup. Compare the same large letters at similar display size. Record the smallest readable line, border symmetry and filenames.
+
+| Setup | Offset from B | Frame IDs | Center detail / border | Verdict |
+|---|---|---|---|---|
+| A · Bare DigiFilm | n/a | — | — | — |
+| B · SoCal alone, closest safe position | 0 mm | — | — | — |
+| C · SoCal alone | +2 mm | — | — | — |
+| D · SoCal alone | +5 mm | — | — | — |
+| E · SoCal alone | +10 mm | — | — | — |
+| F · M25-B + Sensei + SoCal | As fitted | — | — | — |
+
+- [ ] Compare a file copied by USB or microSD with the same frame exported through the app. In-camera processing may already be present.
+- [ ] Repeat with a close target 15–30 cm away. Optionally test the converter over a phone’s 1× camera with autofocus. Record which camera focused and at what distance.
+
+If A is blurry, troubleshoot the bare camera first. If B–E give a repeatable improvement over F, measure the best spacing before revising the carrier. If only the border changes and A is sharp, investigate optical compatibility before printing again. Keep adhesive and TPU changes on hold.
 
 ## 1. Unpack and measure
 
@@ -229,12 +268,12 @@ If shading the seams repeatedly restores contrast, investigate side light. A fix
 
 | Decision | Finding and evidence |
 |---|---|
-| SoCal and B&H part compatibility | — |
+| SoCal and B&H part compatibility | The SoCal and Sensei ring fit together during the M25-B trial. Direct V4 fit remains open. |
 | Best M25 fit, repeatability and rear clearance | B gave the best initial entry from the bed side. M25-B accepted the ring and dry-fitted on the camera. Repeatability, release and clearance remain open. |
 | Best direct carrier, or why none passed | — |
-| Finder, flash and fisheye quality | — |
-| Side light and preferred seal, if any | — |
-| Next change or repeat test | — |
+| Finder, flash and fisheye quality | Severe blur across [four frames](#first-socal-photos). Finder and flash effects unverified. |
+| Side light and preferred seal, if any | No obvious leak observed during the dry fit. Controlled comparison pending. |
+| Next change or repeat test | [Daylight spacing test A–F](#focus-and-spacing) before redesign. |
 
 - [ ] Update the overall status and ring trial separately. Use **Partial**, **Stopped** or **Complete** for tests you started. Remove location metadata before publishing. Save images in a `socal-01/` folder beside this file and link them in the tables. Include the setup in filenames, such as `grid-bare.jpg`, `grid-m25-b.jpg` and `grid-v41-iii.jpg`.
 - [ ] Update only the [open tests](../../README.md#open-tests) supported by the evidence. Keep attachment strength, long-term retention and Moment fit open. A supported dry fit cannot establish them.

@@ -1,8 +1,8 @@
 # DigiFilm Lens
 
 > [!WARNING]
-> **Experimental hardware. Light leaks are still untested.**
-> The camera sleeve and printed test plug have been dry-fitted. Neither lens system has been validated as a working assembly. Keep a hand under the lens during tests. Leave the mount unglued until fit, clearance and alignment are confirmed.
+> **Experimental · The SoCal fits, but all four trial photos were severely blurred.**
+> No obvious light leak appeared during the M25-B dry fit. Controlled side-light testing and lens retention are still open. Support the lens by hand and leave the mount unglued. [See the trial and next test](docs/tests/socal-01.md#first-socal-photos).
 
 A printable way to explore fisheye converters on a fixed-lens DigiFilm camera. A 35 mm partial sleeve locates the mount over the barrel while tapered ends clear the curved step between the black and white panels.
 
@@ -10,7 +10,7 @@ A printable way to explore fisheye converters on a fixed-lens DigiFilm camera. A
 
 <img src="docs/DigiFilm-SoCal.png" width="460" alt="Concept view of the DigiFilm camera with a black fisheye converter">
 
-*AI-assisted concept mockup based on a prototype photo. Lens outline and lettering are illustrative. Physical testing with the SoCal lens is pending.*
+*AI-assisted concept mockup based on a prototype photo. Lens outline and lettering are illustrative. [View the first four photos taken through the converter](#first-socal-photos).*
 
 ## Start here
 
@@ -38,7 +38,7 @@ On GitHub, open a ZIP and choose **Download raw file**. Extract it and read the 
 
 | Part | Where it fits |
 |---|---|
-| [SoCal Cameras 37 mm 0.2× LO-PRO](https://socalcameras.com/products/socal-cameras-37mm-0-2x-lo-pro-fisheye-for-camcorders-new-black-1) | Target for the V4 series. The 37 mm diameter is listed. The 0.75 mm pitch and rear clearance need verification. |
+| [SoCal Cameras 37 mm 0.2× LO-PRO](https://socalcameras.com/products/socal-cameras-37mm-0-2x-lo-pro-fisheye-for-camcorders-new-black-1) | Dry-fitted via the Sensei ring on M25-B. Direct V4 engagement is unverified. The 0.75 mm pitch and rear clearance need verification. |
 | [Sensei SUR-2537 aluminum 25–37 mm step-up ring at B&H](https://www.bhphotovideo.com/c/product/997649-REG/sensei_sur_2537_25_37mm_step_up_ring.html) | M25 targets the small male thread. Its pitch is provisionally 0.75 mm. The metal 37 mm socket faces the lens. It cannot test the female V4 socket. |
 | [Moment 14 mm fisheye](https://www.shopmoment.com/products/14mm-fisheye-lens) · [Mobile lenses](https://www.shopmoment.com/collections/mobile-lenses) | Select T-Series for the separate bayonet experiment. Lens engagement and alignment are pending. |
 | [3M 9472LE double-sided transfer tape with 300LSE adhesive](https://www.3m.com/3M/en_US/p/d/b40071705/) | Industrial adhesive reference. The clear tape is 0.13 mm thick. Use a removable shim to check spacing during dry fits. [Seal test procedure](docs/37mm.md#seal-and-adhesive-test). |
@@ -69,7 +69,7 @@ M25 keeps the V4.2 grip and replaces the center with a 25 mm through-thread. The
 
 ### What the prints taught us
 
-On the test camera, 35.2 mm had some travel. A 35.0 mm bore and 5 mm central sleeve depth gave the best fit. A longer wrap hit the curved housing, so the B profile tapers toward the ends. The V4.1 sleeve wraps 153° around the barrel, compared with 144° for V2.2. The original V4 threads were hard to start. With the V4.1 pilot plug, II and III engaged and III felt most secure. That result covers printed parts only. The SoCal fit, optical alignment, long-term attachment, light sealing and viewfinder clearance with the actual converter remain open.
+On the test camera, 35.2 mm had some travel. A 35.0 mm bore and 5 mm central sleeve depth gave the best fit. A longer wrap hit the curved housing, so the B profile tapers toward the ends. The V4.1 sleeve wraps 153° around the barrel, compared with 144° for V2.2. The original V4 threads were hard to start. With the V4.1 pilot plug, II and III engaged and III felt most secure. That result covers printed parts only. Direct V4 fit with the SoCal, optical alignment, long-term attachment, light sealing and viewfinder clearance with the actual converter remain open.
 
 ### Why test the thread start?
 
@@ -97,6 +97,20 @@ The side view shows a gap at the curved panel transition. Whether that gap affec
 
 [Band 01](downloads/DigiFilm-M25-B-Band-01.zip) stretches around the 24 scallops of the existing carrier. Its two flaps aim to shade the side gaps. The band cannot hold the lens on the camera. Use the [illustrated guide](docs/DigiFilm-M25-B-Band-Guide.pdf) and [page 7](docs/tests/DigiFilm-SoCal-Checklist.pdf#page=7) to compare the same scene with the seams open, shaded by card and covered by the band. **Physical band fit and light blocking remain untested.**
 
+### First SoCal photos
+
+**December 29, 2026 · DigiFilm → M25-B → Sensei 25–37 mm → SoCal 0.2× LO-PRO**
+
+The parts fit together by hand. All four indoor frames show strong curvature and a dark border, but even the center lacks usable detail. No obvious side leak was reported. These images alone cannot tell us whether spacing, focus compatibility or processing caused the blur. Select a frame for the full image.
+
+| RETR0176 | RETR0177 |
+|---|---|
+| [![Trial RETR0176, blurred fisheye view](docs/tests/socal-01/RETR0176.webp)](docs/tests/socal-01/RETR0176.webp) | [![Trial RETR0177, blurred fisheye view](docs/tests/socal-01/RETR0177.webp)](docs/tests/socal-01/RETR0177.webp) |
+| **RETR0178** | **RETR0179** |
+| [![Trial RETR0178, blurred fisheye view](docs/tests/socal-01/RETR0178.webp)](docs/tests/socal-01/RETR0178.webp) | [![Trial RETR0179, blurred fisheye view](docs/tests/socal-01/RETR0179.webp)](docs/tests/socal-01/RETR0179.webp) |
+
+**Next experiment** · [Compare six setups in daylight](docs/tests/socal-01.md#focus-and-spacing) with the same target, starting with the bare camera. [Print page 8](docs/tests/DigiFilm-SoCal-Checklist.pdf#page=8) to record the results before changing the mount.
+
 ### Open tests
 
 [**Test 01 · Results log**](docs/tests/socal-01.md) · [**Printable checklist**](docs/tests/DigiFilm-SoCal-Checklist.pdf)
@@ -106,6 +120,7 @@ Use **page 5** for the [M25-B carrier](docs/tests/socal-01.md#m25-step-up-ring) 
 - [x] **First M25 trial** — [All three original carriers failed](docs/tests/socal-01.md#first-m25-trial).
 - [x] **Select the thread entry** — [B worked best from the bed side](docs/tests/socal-01.md#m25-entry-test).
 - [x] **M25-B initial dry fit** — Metal ring threaded into the full carrier and held against the camera.
+- [x] **First SoCal photos** — Full dry fit achieved. Image quality failed in [all four frames](#first-socal-photos).
 - [ ] **M25-B repeatability** — Verify the ring pitch independently. Test the 25 mm end off camera for a flush seat, no play and clean release on three attempts. Check rear clearance again with the lens attached.
 - [ ] **Side light leaks** — Compare open and shaded seams on each mount. Test Band 01 on M25-B. Try gaskets A and B separately on V4.3 only. Check flare and contrast.
 - [ ] **Real metal threads** — Measure the SoCal pitch and rear projection. Check for binding, wobble, bottoming and glass clearance.
